@@ -1,13 +1,13 @@
 {
- "updated_utc": "2026-12-06T02:09:11+00:00",
+ "updated_utc": "2026-12-06T09:04:00+00:00",
  "errors": [],
  "tiktok": {
   "followers": 1,
-  "likes": 488,
-  "posts": 61,
-  "views": 13756,
-  "median": 175,
-  "best": 1221,
+  "likes": 509,
+  "posts": 62,
+  "views": 14139,
+  "median": 174,
+  "best": 1227,
   "over_1k": 1,
   "over_10k": 0,
   "videos": [
@@ -70,7 +70,7 @@
    {
     "id": "7710748098905083149",
     "ts": 1795298449,
-    "views": 1221,
+    "views": 1227,
     "likes": 29,
     "caption": "Amapiano to the world 🎶 Speed can't stop singing in GTA 6 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7710748098905083149"
@@ -182,7 +182,7 @@
    {
     "id": "7712248122780454157",
     "ts": 1795647696,
-    "views": 59,
+    "views": 61,
     "likes": 1,
     "caption": "Speed really sent the dirt bike backflip in GTA 6 😭🏍️",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7712248122780454157"
@@ -198,7 +198,7 @@
    {
     "id": "7712282677759495437",
     "ts": 1795655739,
-    "views": 56,
+    "views": 57,
     "likes": 0,
     "caption": "Speed dragging a whole safe through the city in GTA 6 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7712282677759495437"
@@ -318,7 +318,7 @@
    {
     "id": "7714134527433510158",
     "ts": 1796086912,
-    "views": 159,
+    "views": 160,
     "likes": 3,
     "caption": "why are the cops everywhere in gta 6 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7714134527433510158"
@@ -342,7 +342,7 @@
    {
     "id": "7714474624435670286",
     "ts": 1796166099,
-    "views": 11,
+    "views": 12,
     "likes": 1,
     "caption": "46 hours live for this",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7714474624435670286"
@@ -430,7 +430,7 @@
    {
     "id": "7715216724404096270",
     "ts": 1796338878,
-    "views": 367,
+    "views": 368,
     "likes": 29,
     "caption": "he really kept this secret for years",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7715216724404096270"
@@ -454,7 +454,7 @@
    {
     "id": "7715634184823295263",
     "ts": 1796436075,
-    "views": 341,
+    "views": 342,
     "likes": 13,
     "caption": "pressure is real now 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7715634184823295263"
@@ -462,23 +462,23 @@
    {
     "id": "7715649630314319118",
     "ts": 1796439683,
-    "views": 571,
-    "likes": 32,
+    "views": 760,
+    "likes": 49,
     "caption": "far off but that's crazy for day 1",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7715649630314319118"
    },
    {
     "id": "7715897145424907533",
     "ts": 1796497299,
-    "views": 254,
-    "likes": 15,
+    "views": 269,
+    "likes": 16,
     "caption": "See you at the top bro 🥹",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7715897145424907533"
    },
    {
     "id": "7715927947646946590",
     "ts": 1796504475,
-    "views": 2,
+    "views": 5,
     "likes": 0,
     "caption": "little speed would be proud 🥹",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7715927947646946590"
@@ -486,7 +486,7 @@
    {
     "id": "7715958923555015949",
     "ts": 1796511700,
-    "views": 0,
+    "views": 7,
     "likes": 0,
     "caption": "60m pro level, 100m not yet 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7715958923555015949"
@@ -494,13 +494,21 @@
    {
     "id": "7715989852528971022",
     "ts": 1796518888,
-    "views": 135,
+    "views": 143,
     "likes": 2,
     "caption": "Wait for the time 😳",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7715989852528971022"
+   },
+   {
+    "id": "7716020690146659597",
+    "ts": 1796526068,
+    "views": 148,
+    "likes": 3,
+    "caption": "winner takes it all 😭",
+    "url": "https://www.tiktok.com/@streamfarmhq/video/7716020690146659597"
    }
   ],
-  "checked_utc": "2026-12-06T02:09:11+00:00"
+  "checked_utc": "2026-12-06T09:04:00+00:00"
  },
  "youtube": {
   "subscribers": null,
