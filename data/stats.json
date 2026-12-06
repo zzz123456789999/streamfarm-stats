@@ -1,11 +1,11 @@
 {
- "updated_utc": "2026-12-06T01:10:32+00:00",
+ "updated_utc": "2026-12-06T01:17:19+00:00",
  "errors": [],
  "tiktok": {
   "followers": 1,
-  "likes": 464,
+  "likes": 465,
   "posts": 61,
-  "views": 13396,
+  "views": 13474,
   "median": 174,
   "best": 1219,
   "over_1k": 1,
@@ -462,15 +462,15 @@
    {
     "id": "7715649630314319118",
     "ts": 1796439683,
-    "views": 477,
-    "likes": 24,
+    "views": 489,
+    "likes": 25,
     "caption": "far off but that's crazy for day 1",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7715649630314319118"
    },
    {
     "id": "7715897145424907533",
     "ts": 1796497299,
-    "views": 94,
+    "views": 105,
     "likes": 1,
     "caption": "See you at the top bro 🥹",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7715897145424907533"
@@ -494,13 +494,13 @@
    {
     "id": "7715989852528971022",
     "ts": 1796518888,
-    "views": 31,
+    "views": 86,
     "likes": 0,
     "caption": "Wait for the time 😳",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7715989852528971022"
    }
   ],
-  "checked_utc": "2026-12-06T01:10:32+00:00"
+  "checked_utc": "2026-12-06T01:17:19+00:00"
  },
  "youtube": {
   "subscribers": null,
