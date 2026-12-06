@@ -1,13 +1,13 @@
 {
- "updated_utc": "2026-12-06T01:17:19+00:00",
+ "updated_utc": "2026-12-06T02:09:11+00:00",
  "errors": [],
  "tiktok": {
   "followers": 1,
-  "likes": 465,
+  "likes": 488,
   "posts": 61,
-  "views": 13474,
-  "median": 174,
-  "best": 1219,
+  "views": 13756,
+  "median": 175,
+  "best": 1221,
   "over_1k": 1,
   "over_10k": 0,
   "videos": [
@@ -70,7 +70,7 @@
    {
     "id": "7710748098905083149",
     "ts": 1795298449,
-    "views": 1219,
+    "views": 1221,
     "likes": 29,
     "caption": "Amapiano to the world 🎶 Speed can't stop singing in GTA 6 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7710748098905083149"
@@ -462,16 +462,16 @@
    {
     "id": "7715649630314319118",
     "ts": 1796439683,
-    "views": 489,
-    "likes": 25,
+    "views": 571,
+    "likes": 32,
     "caption": "far off but that's crazy for day 1",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7715649630314319118"
    },
    {
     "id": "7715897145424907533",
     "ts": 1796497299,
-    "views": 105,
-    "likes": 1,
+    "views": 254,
+    "likes": 15,
     "caption": "See you at the top bro 🥹",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7715897145424907533"
    },
@@ -494,13 +494,13 @@
    {
     "id": "7715989852528971022",
     "ts": 1796518888,
-    "views": 86,
-    "likes": 0,
+    "views": 135,
+    "likes": 2,
     "caption": "Wait for the time 😳",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7715989852528971022"
    }
   ],
-  "checked_utc": "2026-12-06T01:17:19+00:00"
+  "checked_utc": "2026-12-06T02:09:11+00:00"
  },
  "youtube": {
   "subscribers": null,
@@ -796,14 +796,14 @@
  },
  "instagram": {
   "followers": 0,
-  "posts": 50,
-  "views": 2220,
+  "posts": 51,
+  "views": 2088,
   "median": 142,
   "best": 202,
   "over_1k": 0,
   "over_10k": 0,
   "window": "latest 20 reels",
-  "checked_utc": "2026-12-05T23:55:00+00:00"
+  "checked_utc": "2026-12-06T02:05:19+00:00"
  },
  "money": {
   "approved_usd": 0,
