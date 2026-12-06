@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Stream Farm · live stats</title>
+<style>
+  :root { --bg:#0e0f12; --panel:#17191e; --line:#2a2d35; --fg:#f2f3f5; --muted:#9097a3; --accent:#3ddc84; --warn:#f5b942; --bad:#ff6b6b; --bar:#5b8cff; }
+  @media (prefers-color-scheme: light) { :root { --bg:#f6f7f9; --panel:#fff; --line:#e3e5ea; --fg:#14161a; --muted:#5f6672; --bar:#3b6cf0; } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  main { max-width:1100px; margin:0 auto; padding:24px 16px 48px; display:flex; flex-direction:column; gap:28px; }
+  h1 { margin:0; font-size:28px; font-weight:700; letter-spacing:-.01em; }
+  h1 span { color:var(--accent); }
+  h2 { margin:0 0 12px; font-size:17px; font-weight:600; }
+  .lede { color:var(--muted); margin:6px 0 0; }
+  .lede b { color:var(--fg); }
+  .live { display:inline-flex; align-items:center; gap:6px; font-size:13px; color:var(--muted); margin-top:8px; }
+  .dot { width:8px; height:8px; border-radius:50%; background:var(--accent); animation:pulse 2s infinite; }
+  @keyframes pulse { 50% { opacity:.3; } }
+  @media (prefers-reduced-motion: reduce) { .dot { animation:none; } }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:12px; }
+  .card { background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:16px; display:flex; flex-direction:column; gap:6px; }
+  .label { color:var(--muted); font-size:13px; }
+  .num { font-size:32px; font-weight:700; font-variant-numeric:tabular-nums; }
+  .sub { color:var(--muted); font-size:12px; }
+  .bar { height:6px; border-radius:3px; background:var(--line); overflow:hidden; }
+  .bar > div { height:100%; background:var(--warn); width:0; transition:width .6s; }
+  .chart { background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:12px; position:relative; }
+  .chart svg { display:block; width:100%; }
+  .chart text { fill:var(--muted); font-size:11px; }
+  .tip { position:absolute; pointer-events:none; background:var(--bg); border:1px solid var(--line); border-radius:8px; padding:8px 10px; font-size:12px; max-width:240px; display:none; box-shadow:0 6px 20px rgba(0,0,0,.25); }
+  .tabs { display:flex; gap:6px; margin-bottom:10px; }
+  .tabs button { background:var(--panel); color:var(--fg); border:1px solid var(--line); border-radius:999px; padding:5px 12px; font:inherit; font-size:13px; cursor:pointer; }
+  .tabs button[aria-pressed="true"] { background:var(--fg); color:var(--bg); }
+  .tablewrap { overflow-x:auto; background:var(--panel); border:1px solid var(--line); border-radius:12px; }
+  table { border-collapse:collapse; width:100%; font-variant-numeric:tabular-nums; font-size:14px; }
+  th, td { text-align:left; padding:10px 12px; border-bottom:1px solid var(--line); vertical-align:top; }
+  th { color:var(--muted); font-weight:500; font-size:12px; }
+  tr:last-child td { border-bottom:0; }
+  a { color:inherit; }
+  .err { color:var(--bad); font-size:13px; }
+  .foot { color:var(--muted); font-size:12px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Stream <span>Farm</span> · live stats</h1>
+    <p class="lede" id="lede">Loading…</p>
+    <div class="live"><span class="dot"></span><span id="updated">—</span></div>
+    <div class="err" id="errors"></div>
+  </header>
+
+  <section>
+    <h2>The needle: views that turn into money</h2>
+    <div class="grid">
+      <div class="card"><div class="label">TikTok followers</div><div class="num" id="k-followers">—</div><div class="bar"><div id="b-followers"></div></div><div class="sub">Goal: 1,000</div></div>
+      <div class="card"><div class="label">Best clip (any platform)</div><div class="num" id="k-best">—</div><div class="bar"><div id="b-best"></div></div><div class="sub">Paid gate: 10,000 views</div></div>
+      <div class="card"><div class="label">Median TikTok views per post</div><div class="num" id="k-median">—</div><div class="sub" id="k-median-sub">—</div></div>
+      <div class="card"><div class="label">Campaign money approved</div><div class="num" id="k-money">—</div><div class="sub" id="k-money-sub">—</div></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Views per post</h2>
+    <div class="tabs" role="group" aria-label="Platform">
+      <button data-p="tiktok" aria-pressed="true">TikTok</button>
+      <button data-p="youtube" aria-pressed="false">YouTube</button>
+    </div>
+    <div class="chart" id="chart"><div class="tip" id="tip"></div></div>
+  </section>
+
+  <section>
+    <h2>By platform</h2>
+    <div class="tablewrap"><table>
+      <thead><tr><th>Platform</th><th>Followers</th><th>Posts</th><th>Views</th><th>Median</th><th>Best</th><th>Over 1K</th><th>Updated</th></tr></thead>
+      <tbody id="platforms"></tbody>
+    </table></div>
+  </section>
+
+  <section>
+    <h2>Top 10 clips</h2>
+    <div class="tablewrap"><table>
+      <thead><tr><th>#</th><th>Clip</th><th>Platform</th><th>Views</th><th>Posted (ET)</th></tr></thead>
+      <tbody id="top"></tbody>
+    </table></div>
+  </section>
+
+  <p class="foot">TikTok and YouTube refresh automatically about every 30 minutes. Instagram and campaign money update from the laptop. This page reloads its numbers every 5 minutes.</p>
+</main>
+<script>
+const GATE = 10000, GOAL = 1000;
+const fmt = (n) => n == null ? '—' : Number(n).toLocaleString('en-US');
+const et = (ts) => ts ? new Date(ts * 1000).toLocaleString('en-US', { timeZone: 'America/New_York', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' }) : '—';
+const ago = (iso) => { if (!iso) return '—'; const m = Math.round((Date.now() - new Date(iso)) / 60000); return m < 1 ? 'just now' : m < 60 ? m + ' min ago' : m < 1440 ? Math.round(m / 60) + ' h ago' : Math.round(m / 1440) + ' d ago'; };
+const $ = (id) => document.getElementById(id);
+let S = null, platform = 'tiktok';
+
+function el(tag, text, attrs) { const e = document.createElement(tag); if (text != null) e.textContent = text; if (attrs) for (const k in attrs) e.setAttribute(k, attrs[k]); return e; }
+
+function render() {
+  const tt = S.tiktok || {}, yt = S.youtube || {}, ig = S.instagram || {}, money = S.money || {};
+  const all = [...(tt.videos || []).map((v) => ({ ...v, p: 'TikTok' })), ...(yt.videos || []).map((v) => ({ ...v, p: 'YouTube' }))];
+  const best = all.reduce((a, b) => (b.views > (a ? a.views : -1) ? b : a), null);
+  const bestViews = Math.max(best ? best.views : 0, ig.best || 0);
+  $('lede').replaceChildren('Best clip so far: ', el('b', fmt(bestViews) + ' views'), ', which is ', el('b', (Math.round(1000 * bestViews / GATE) / 10) + '%'), ' of the 10,000 a campaign needs before it pays. ',
+    el('b', fmt(tt.over_10k || 0)), ' TikTok clips past 10K so far.');
+  $('updated').textContent = 'Live · TikTok + YouTube updated ' + ago(S.updated_utc);
+  $('errors').textContent = (S.errors || []).length ? 'Last pull had a problem: ' + S.errors.join(' · ') + ' (showing the last good numbers)' : '';
+  $('k-followers').textContent = fmt(tt.followers);
+  $('b-followers').style.width = Math.max(1, Math.min(100, 100 * (tt.followers || 0) / GOAL)) + '%';
+  $('k-best').textContent = fmt(bestViews);
+  $('b-best').style.width = Math.min(100, 100 * bestViews / GATE) + '%';
+  $('k-median').textContent = fmt(tt.median);
+  $('k-median-sub').textContent = fmt(tt.posts) + ' posts · ' + fmt(tt.views) + ' views total';
+  $('k-money').textContent = '$' + fmt(money.approved_usd || 0);
+  $('k-money-sub').textContent = money.note || '';
+
+  const tb = $('platforms'); tb.replaceChildren();
+  [['TikTok', tt.followers, tt, tt.checked_utc], ['YouTube', yt.subscribers, yt, yt.checked_utc], ['Instagram', ig.followers, ig, ig.checked_utc]].forEach(([name, f, s, t]) => {
+    const tr = el('tr');
+    [name, fmt(f), fmt(s.posts), fmt(s.views), fmt(s.median), fmt(s.best), fmt(s.over_1k), ago(t)].forEach((x) => tr.appendChild(el('td', x)));
+    tb.appendChild(tr);
+  });
+
+  const top = $('top'); top.replaceChildren();
+  all.sort((a, b) => b.views - a.views).slice(0, 10).forEach((v, i) => {
+    const tr = el('tr'); tr.appendChild(el('td', i + 1));
+    const td = el('td'); const a = el('a', v.caption || '(no caption)', { href: v.url, target: '_blank', rel: 'noopener' }); td.appendChild(a); tr.appendChild(td);
+    [v.p, fmt(v.views), et(v.ts)].forEach((x) => tr.appendChild(el('td', x)));
+    top.appendChild(tr);
+  });
+  chart();
+}
+
+function chart() {
+  const box = $('chart'), tip = $('tip');
+  box.querySelectorAll('svg').forEach((s) => s.remove());
+  const vids = ((S[platform] || {}).videos || []).slice().sort((a, b) => (a.ts || 0) - (b.ts || 0));
+  const W = box.clientWidth - 24, H = 240, L = 44, B = 24, T = 8;
+  const NS = 'http://www.w3.org/2000/svg';
+  const svg = document.createElementNS(NS, 'svg'); svg.setAttribute('viewBox', `0 0 ${W} ${H}`); svg.setAttribute('role', 'img');
+  svg.setAttribute('aria-label', `Views on each of ${vids.length} ${platform} posts`);
+  const max = Math.max(1100, ...vids.map((v) => v.views));
+  const nice = Math.pow(10, Math.floor(Math.log10(max))); const top = Math.ceil(max / nice) * nice;
+  const y = (v) => T + (H - B - T) * (1 - v / top);
+  const bw = vids.length ? (W - L) / vids.length : 0;
+  for (let i = 0; i <= 4; i++) {
+    const v = top * i / 4, yy = y(v);
+    const ln = document.createElementNS(NS, 'line'); ln.setAttribute('x1', L); ln.setAttribute('x2', W); ln.setAttribute('y1', yy); ln.setAttribute('y2', yy);
+    ln.setAttribute('stroke', 'var(--line)'); svg.appendChild(ln);
+    const tx = document.createElementNS(NS, 'text'); tx.setAttribute('x', L - 6); tx.setAttribute('y', yy + 4); tx.setAttribute('text-anchor', 'end');
+    tx.textContent = v >= 1000 ? (v / 1000) + 'K' : v; svg.appendChild(tx);
+  }
+  const ref = document.createElementNS(NS, 'line'); ref.setAttribute('x1', L); ref.setAttribute('x2', W); ref.setAttribute('y1', y(1000)); ref.setAttribute('y2', y(1000));
+  ref.setAttribute('stroke', 'var(--warn)'); ref.setAttribute('stroke-dasharray', '4 3'); svg.appendChild(ref);
+  let lastDay = '';
+  vids.forEach((v, i) => {
+    const r = document.createElementNS(NS, 'rect');
+    r.setAttribute('x', L + i * bw + bw * 0.1); r.setAttribute('width', Math.max(1, bw * 0.8));
+    r.setAttribute('y', y(v.views)); r.setAttribute('height', Math.max(0, H - B - y(v.views)));
+    r.setAttribute('fill', v.views >= 1000 ? 'var(--accent)' : 'var(--bar)'); r.setAttribute('rx', 2);
+    const show = (ev) => { const b = box.getBoundingClientRect(); tip.replaceChildren(el('div', v.caption), el('div', fmt(v.views) + ' views · ' + et(v.ts))); tip.style.display = 'block';
+      tip.style.left = Math.min(ev.clientX - b.left + 10, b.width - 250) + 'px'; tip.style.top = Math.max(0, ev.clientY - b.top - 60) + 'px'; };
+    r.addEventListener('pointerenter', show); r.addEventListener('pointermove', show); r.addEventListener('pointerleave', () => { tip.style.display = 'none'; });
+    r.addEventListener('click', () => window.open(v.url, '_blank', 'noopener'));
+    svg.appendChild(r);
+    const day = v.ts ? new Date(v.ts * 1000).toLocaleDateString('en-US', { timeZone: 'America/New_York', month: 'short', day: 'numeric' }) : '';
+    if (day && day !== lastDay && (i === 0 || L + i * bw - (svg._lx || -99) > 46)) {
+      const tx = document.createElementNS(NS, 'text'); tx.setAttribute('x', L + i * bw); tx.setAttribute('y', H - 6); tx.textContent = day; svg.appendChild(tx); svg._lx = L + i * bw;
+    }
+    lastDay = day;
+  });
+  box.appendChild(svg);
+}
+
+document.querySelectorAll('.tabs button').forEach((b) => b.addEventListener('click', () => {
+  platform = b.dataset.p; document.querySelectorAll('.tabs button').forEach((x) => x.setAttribute('aria-pressed', String(x === b))); if (S) chart();
+}));
+window.addEventListener('resize', () => { if (S) chart(); });
+
+async function load() {
+  try {
+    const r = await fetch('data/stats.json?t=' + Date.now(), { cache: 'no-store' });
+    S = await r.json(); render();
+  } catch (e) { $('lede').textContent = 'Could not load stats: ' + e.message; }
+}
+load(); setInterval(load, 5 * 60 * 1000);
+setInterval(() => { if (S) $('updated').textContent = 'Live · TikTok + YouTube updated ' + ago(S.updated_utc); }, 30000);
+</script>
+</body>
+</html>
