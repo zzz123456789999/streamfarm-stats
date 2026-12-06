@@ -88,7 +88,7 @@
     </table></div>
   </section>
 
-  <p class="foot">TikTok and YouTube refresh automatically about every 30 minutes. Instagram and campaign money update from the laptop. This page reloads its numbers every 5 minutes.</p>
+  <p class="foot">TikTok refreshes automatically about every 30 minutes. YouTube and Instagram update from the laptop 4 times a day (YouTube blocks cloud servers). Campaign money is updated by hand. This page reloads its numbers every 5 minutes.</p>
 </main>
 <script>
 const GATE = 10000, GOAL = 1000;
@@ -107,7 +107,7 @@ function render() {
   const bestViews = Math.max(best ? best.views : 0, ig.best || 0);
   $('lede').replaceChildren('Best clip so far: ', el('b', fmt(bestViews) + ' views'), ', which is ', el('b', (Math.round(1000 * bestViews / GATE) / 10) + '%'), ' of the 10,000 a campaign needs before it pays. ',
     el('b', fmt(tt.over_10k || 0)), ' TikTok clips past 10K so far.');
-  $('updated').textContent = 'Live · TikTok + YouTube updated ' + ago(S.updated_utc);
+  $('updated').textContent = 'Live · TikTok updated ' + ago(S.updated_utc);
   $('errors').textContent = (S.errors || []).length ? 'Last pull had a problem: ' + S.errors.join(' · ') + ' (showing the last good numbers)' : '';
   $('k-followers').textContent = fmt(tt.followers);
   $('b-followers').style.width = Math.max(1, Math.min(100, 100 * (tt.followers || 0) / GOAL)) + '%';
@@ -188,7 +188,7 @@ async function load() {
   } catch (e) { $('lede').textContent = 'Could not load stats: ' + e.message; }
 }
 load(); setInterval(load, 5 * 60 * 1000);
-setInterval(() => { if (S) $('updated').textContent = 'Live · TikTok + YouTube updated ' + ago(S.updated_utc); }, 30000);
+setInterval(() => { if (S) $('updated').textContent = 'Live · TikTok updated ' + ago(S.updated_utc); }, 30000);
 </script>
 </body>
 </html>

@@ -73,6 +73,8 @@ def youtube():
         v, ts, title = out.split("|", 2)
         shorts.append({"id": vid, "ts": int(ts) if ts.isdigit() else None, "views": int(v) if v.isdigit() else 0,
                        "caption": title.split(" #")[0].strip()[:90], "url": f"https://www.youtube.com/shorts/{vid}"})
+    if not shorts:
+        raise RuntimeError("YouTube blocked this server; numbers come from the laptop")
     subs = None
     try:
         h = get(f"https://www.youtube.com/channel/{YT_CHANNEL}")
@@ -89,23 +91,33 @@ def summary(views):
 
 
 def main():
+    only = sys.argv[sys.argv.index("--only") + 1] if "--only" in sys.argv else None
     old = load("stats.json", {})
     manual = load("manual.json", {})
-    out = {"updated_utc": NOW.isoformat(timespec="seconds"), "errors": []}
+    if only == "youtube":
+        out = {"updated_utc": old.get("updated_utc"), "errors": old.get("errors", [])}
+    else:
+        out = {"updated_utc": NOW.isoformat(timespec="seconds"), "errors": []}
     try:
+        if only == "youtube":
+            raise RuntimeError("skipped")
         vids, prof = tiktok()
         out["tiktok"] = {"followers": prof.get("followers", old.get("tiktok", {}).get("followers")),
                          "likes": prof.get("likes"), **summary([v["views"] for v in vids]), "videos": vids,
                          "checked_utc": out["updated_utc"]}
     except Exception as ex:
-        out["errors"].append(f"TikTok: {ex}")
+        if str(ex) != "skipped":
+            out["errors"].append(f"TikTok: {ex}")
         out["tiktok"] = old.get("tiktok", {})
     try:
+        if os.environ.get("GITHUB_ACTIONS"):
+            raise RuntimeError("blocked: YouTube refuses cloud servers, the laptop updates it")
         shorts, subs = youtube()
         out["youtube"] = {"subscribers": subs, **summary([s["views"] for s in shorts]), "videos": shorts,
-                          "checked_utc": out["updated_utc"]}
+                          "checked_utc": NOW.isoformat(timespec="seconds")}
     except Exception as ex:
-        out["errors"].append(f"YouTube: {ex}")
+        if "blocked" not in str(ex):
+            out["errors"].append(f"YouTube: {ex}")
         out["youtube"] = old.get("youtube", {})
     ig = manual.get("instagram", {})
     rv = ig.get("reel_views") or []
