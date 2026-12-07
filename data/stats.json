@@ -1,13 +1,13 @@
 {
- "updated_utc": "2026-12-06T18:03:16+00:00",
+ "updated_utc": "2026-12-07T00:00:30+00:00",
  "errors": [],
  "tiktok": {
   "followers": 1,
   "likes": 509,
-  "posts": 62,
-  "views": 14155,
-  "median": 174,
-  "best": 1231,
+  "posts": 65,
+  "views": 14173,
+  "median": 168,
+  "best": 1233,
   "over_1k": 1,
   "over_10k": 0,
   "videos": [
@@ -70,7 +70,7 @@
    {
     "id": "7710748098905083149",
     "ts": 1795298449,
-    "views": 1231,
+    "views": 1233,
     "likes": 29,
     "caption": "Amapiano to the world 🎶 Speed can't stop singing in GTA 6 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7710748098905083149"
@@ -126,7 +126,7 @@
    {
     "id": "7711552211976719630",
     "ts": 1795485675,
-    "views": 531,
+    "views": 532,
     "likes": 16,
     "caption": "Kai Cenat's first failed mission in GTA 6 was a plane landing 😭✈️",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7711552211976719630"
@@ -398,7 +398,7 @@
    {
     "id": "7714876335214136589",
     "ts": 1796259639,
-    "views": 8,
+    "views": 9,
     "likes": 0,
     "caption": "bro almost leaked the code live",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7714876335214136589"
@@ -430,7 +430,7 @@
    {
     "id": "7715216724404096270",
     "ts": 1796338878,
-    "views": 368,
+    "views": 369,
     "likes": 29,
     "caption": "he really kept this secret for years",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7715216724404096270"
@@ -446,7 +446,7 @@
    {
     "id": "7715278334992731422",
     "ts": 1796353241,
-    "views": 10,
+    "views": 11,
     "likes": 0,
     "caption": "this one hit different 🥹",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7715278334992731422"
@@ -486,7 +486,7 @@
    {
     "id": "7715958923555015949",
     "ts": 1796511700,
-    "views": 7,
+    "views": 8,
     "likes": 0,
     "caption": "60m pro level, 100m not yet 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7715958923555015949"
@@ -502,13 +502,37 @@
    {
     "id": "7716020690146659597",
     "ts": 1796526068,
-    "views": 148,
+    "views": 151,
     "likes": 3,
     "caption": "winner takes it all 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7716020690146659597"
+   },
+   {
+    "id": "7716268226115570958",
+    "ts": 1796583715,
+    "views": 1,
+    "likes": 0,
+    "caption": "he said that ain't my baby 😭",
+    "url": "https://www.tiktok.com/@streamfarmhq/video/7716268226115570958"
+   },
+   {
+    "id": "7716299094192442637",
+    "ts": 1796590897,
+    "views": 0,
+    "likes": 0,
+    "caption": "can you guess all 3? 🤔",
+    "url": "https://www.tiktok.com/@streamfarmhq/video/7716299094192442637"
+   },
+   {
+    "id": "7716329982112304397",
+    "ts": 1796598084,
+    "views": 7,
+    "likes": 0,
+    "caption": "bolt was actually impressed 😭",
+    "url": "https://www.tiktok.com/@streamfarmhq/video/7716329982112304397"
    }
   ],
-  "checked_utc": "2026-12-06T18:03:16+00:00"
+  "checked_utc": "2026-12-07T00:00:30+00:00"
  },
  "youtube": {
   "subscribers": null,
@@ -811,14 +835,14 @@
  },
  "instagram": {
   "followers": 0,
-  "posts": 51,
-  "views": 2088,
-  "median": 142,
+  "posts": 55,
+  "views": 2046,
+  "median": 146,
   "best": 202,
   "over_1k": 0,
   "over_10k": 0,
   "window": "latest 20 reels",
-  "checked_utc": "2026-12-06T02:05:19+00:00"
+  "checked_utc": "2026-12-06T23:53:25+00:00"
  },
  "money": {
   "approved_usd": 0,
