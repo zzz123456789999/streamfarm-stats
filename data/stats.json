@@ -1,12 +1,12 @@
 {
- "updated_utc": "2026-12-07T00:28:02+00:00",
+ "updated_utc": "2026-12-07T02:09:53+00:00",
  "errors": [],
  "tiktok": {
   "followers": 1,
-  "likes": 512,
-  "posts": 65,
-  "views": 14264,
-  "median": 168,
+  "likes": 526,
+  "posts": 66,
+  "views": 14671,
+  "median": 174,
   "best": 1234,
   "over_1k": 1,
   "over_10k": 0,
@@ -110,7 +110,7 @@
    {
     "id": "7711413492015828237",
     "ts": 1795453400,
-    "views": 139,
+    "views": 140,
     "likes": 2,
     "caption": "Part 2: Kai Cenat finally found Bigfoot in GTA 6 and had to RUN 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7711413492015828237"
@@ -446,7 +446,7 @@
    {
     "id": "7715278334992731422",
     "ts": 1796353241,
-    "views": 11,
+    "views": 13,
     "likes": 0,
     "caption": "this one hit different 🥹",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7715278334992731422"
@@ -502,8 +502,8 @@
    {
     "id": "7716020690146659597",
     "ts": 1796526068,
-    "views": 156,
-    "likes": 3,
+    "views": 250,
+    "likes": 9,
     "caption": "winner takes it all 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7716020690146659597"
    },
@@ -518,21 +518,29 @@
    {
     "id": "7716299094192442637",
     "ts": 1796590897,
-    "views": 0,
-    "likes": 0,
+    "views": 85,
+    "likes": 1,
     "caption": "can you guess all 3? 🤔",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7716299094192442637"
    },
    {
     "id": "7716329982112304397",
     "ts": 1796598084,
-    "views": 91,
-    "likes": 3,
+    "views": 236,
+    "likes": 10,
     "caption": "bolt was actually impressed 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7716329982112304397"
+   },
+   {
+    "id": "7716360905130282271",
+    "ts": 1796605285,
+    "views": 80,
+    "likes": 0,
+    "caption": "bolt really said 5 more years 💀",
+    "url": "https://www.tiktok.com/@streamfarmhq/video/7716360905130282271"
    }
   ],
-  "checked_utc": "2026-12-07T00:28:02+00:00"
+  "checked_utc": "2026-12-07T02:09:53+00:00"
  },
  "youtube": {
   "subscribers": null,
@@ -842,14 +850,14 @@
  },
  "instagram": {
   "followers": 0,
-  "posts": 55,
-  "views": 2046,
-  "median": 146,
+  "posts": 56,
+  "views": 2065,
+  "median": 149,
   "best": 202,
   "over_1k": 0,
   "over_10k": 0,
   "window": "latest 20 reels",
-  "checked_utc": "2026-12-06T23:53:25+00:00"
+  "checked_utc": "2026-12-07T02:05:55+00:00"
  },
  "money": {
   "approved_usd": 0,
