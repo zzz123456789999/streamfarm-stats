@@ -1,13 +1,13 @@
 {
- "updated_utc": "2026-12-07T00:00:30+00:00",
+ "updated_utc": "2026-12-07T00:28:02+00:00",
  "errors": [],
  "tiktok": {
   "followers": 1,
-  "likes": 509,
+  "likes": 512,
   "posts": 65,
-  "views": 14173,
+  "views": 14264,
   "median": 168,
-  "best": 1233,
+  "best": 1234,
   "over_1k": 1,
   "over_10k": 0,
   "videos": [
@@ -70,7 +70,7 @@
    {
     "id": "7710748098905083149",
     "ts": 1795298449,
-    "views": 1233,
+    "views": 1234,
     "likes": 29,
     "caption": "Amapiano to the world 🎶 Speed can't stop singing in GTA 6 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7710748098905083149"
@@ -430,7 +430,7 @@
    {
     "id": "7715216724404096270",
     "ts": 1796338878,
-    "views": 369,
+    "views": 370,
     "likes": 29,
     "caption": "he really kept this secret for years",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7715216724404096270"
@@ -502,7 +502,7 @@
    {
     "id": "7716020690146659597",
     "ts": 1796526068,
-    "views": 151,
+    "views": 156,
     "likes": 3,
     "caption": "winner takes it all 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7716020690146659597"
@@ -526,13 +526,13 @@
    {
     "id": "7716329982112304397",
     "ts": 1796598084,
-    "views": 7,
-    "likes": 0,
+    "views": 91,
+    "likes": 3,
     "caption": "bolt was actually impressed 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7716329982112304397"
    }
   ],
-  "checked_utc": "2026-12-07T00:00:30+00:00"
+  "checked_utc": "2026-12-07T00:28:02+00:00"
  },
  "youtube": {
   "subscribers": null,
