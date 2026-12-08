@@ -1,15 +1,13 @@
 {
- "updated_utc": "2026-12-07T22:18:41+00:00",
- "errors": [
-  "YouTube: Command '['C:\\\\Users\\\\user\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python312\\\\python.exe', '-m', 'yt_dlp', '--no-warnings', '--skip-download', '--print', '%(view_count)s|%(timestamp)s|%(title)s', 'https://www.youtube.com/shorts/ClFMmon67_0']' timed out after -2167.1720000000205 seconds"
- ],
+ "updated_utc": "2026-12-08T03:17:31+00:00",
+ "errors": [],
  "tiktok": {
   "followers": 1,
-  "likes": 538,
-  "posts": 68,
-  "views": 15002,
-  "median": 174,
-  "best": 1248,
+  "likes": 586,
+  "posts": 71,
+  "views": 15755,
+  "median": 178,
+  "best": 1249,
   "over_1k": 1,
   "over_10k": 0,
   "videos": [
@@ -56,7 +54,7 @@
    {
     "id": "7710454220574543118",
     "ts": 1795230032,
-    "views": 761,
+    "views": 762,
     "likes": 29,
     "caption": "Speed had to lock in after running into a gator in GTA 6 🐊",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7710454220574543118"
@@ -72,7 +70,7 @@
    {
     "id": "7710748098905083149",
     "ts": 1795298449,
-    "views": 1248,
+    "views": 1249,
     "likes": 29,
     "caption": "Amapiano to the world 🎶 Speed can't stop singing in GTA 6 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7710748098905083149"
@@ -288,7 +286,7 @@
    {
     "id": "7713778725380295950",
     "ts": 1796004083,
-    "views": 204,
+    "views": 205,
     "likes": 3,
     "caption": "Speed went diving and found THIS...",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7713778725380295950"
@@ -536,7 +534,7 @@
    {
     "id": "7716360905130282271",
     "ts": 1796605285,
-    "views": 173,
+    "views": 182,
     "likes": 5,
     "caption": "bolt really said 5 more years 💀",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7716360905130282271"
@@ -544,21 +542,45 @@
    {
     "id": "7716639457071484174",
     "ts": 1796670166,
-    "views": 174,
-    "likes": 7,
+    "views": 273,
+    "likes": 14,
     "caption": "chinese kung fu is no joke 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7716639457071484174"
    },
    {
     "id": "7716670329774443789",
     "ts": 1796677339,
-    "views": 1,
+    "views": 4,
     "likes": 0,
     "caption": "he just handed him a rolex 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7716670329774443789"
+   },
+   {
+    "id": "7716700947770084622",
+    "ts": 1796684472,
+    "views": 291,
+    "likes": 26,
+    "caption": "bro skipped class for this 😭",
+    "url": "https://www.tiktok.com/@streamfarmhq/video/7716700947770084622"
+   },
+   {
+    "id": "7716731846029102349",
+    "ts": 1796691662,
+    "views": 267,
+    "likes": 13,
+    "caption": "number 1 is not even close 😭",
+    "url": "https://www.tiktok.com/@streamfarmhq/video/7716731846029102349"
+   },
+   {
+    "id": "7716762652592180494",
+    "ts": 1796698833,
+    "views": 81,
+    "likes": 2,
+    "caption": "not the squirrel 😭",
+    "url": "https://www.tiktok.com/@streamfarmhq/video/7716762652592180494"
    }
   ],
-  "checked_utc": "2026-12-07T22:18:41+00:00"
+  "checked_utc": "2026-12-08T03:17:31+00:00"
  },
  "youtube": {
   "subscribers": null,
@@ -868,14 +890,14 @@
  },
  "instagram": {
   "followers": 0,
-  "posts": 56,
-  "views": 2065,
-  "median": 149,
-  "best": 202,
+  "posts": 60,
+  "views": 845,
+  "median": 55,
+  "best": 165,
   "over_1k": 0,
   "over_10k": 0,
-  "window": "latest 20 reels",
-  "checked_utc": "2026-12-07T02:05:55+00:00"
+  "window": "latest 12 reels",
+  "checked_utc": "2026-12-08T02:34:42+00:00"
  },
  "money": {
   "approved_usd": 0,
