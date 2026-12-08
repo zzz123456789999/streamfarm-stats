@@ -1,11 +1,11 @@
 {
- "updated_utc": "2026-12-08T18:25:21+00:00",
+ "updated_utc": "2026-12-08T19:54:49+00:00",
  "errors": [],
  "tiktok": {
   "followers": 1,
   "likes": 588,
   "posts": 71,
-  "views": 15797,
+  "views": 15799,
   "median": 178,
   "best": 1252,
   "over_1k": 1,
@@ -542,7 +542,7 @@
    {
     "id": "7716639457071484174",
     "ts": 1796670166,
-    "views": 277,
+    "views": 278,
     "likes": 14,
     "caption": "chinese kung fu is no joke 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7716639457071484174"
@@ -550,7 +550,7 @@
    {
     "id": "7716670329774443789",
     "ts": 1796677339,
-    "views": 6,
+    "views": 7,
     "likes": 0,
     "caption": "he just handed him a rolex 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7716670329774443789"
@@ -580,7 +580,7 @@
     "url": "https://www.tiktok.com/@streamfarmhq/video/7716762652592180494"
    }
   ],
-  "checked_utc": "2026-12-08T18:25:21+00:00"
+  "checked_utc": "2026-12-08T19:54:49+00:00"
  },
  "youtube": {
   "subscribers": null,
