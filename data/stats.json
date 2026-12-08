@@ -1,6 +1,8 @@
 {
  "updated_utc": "2026-12-07T22:18:41+00:00",
- "errors": [],
+ "errors": [
+  "YouTube: Command '['C:\\\\Users\\\\user\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python312\\\\python.exe', '-m', 'yt_dlp', '--no-warnings', '--skip-download', '--print', '%(view_count)s|%(timestamp)s|%(title)s', 'https://www.youtube.com/shorts/ClFMmon67_0']' timed out after -2167.1720000000205 seconds"
+ ],
  "tiktok": {
   "followers": 1,
   "likes": 538,
