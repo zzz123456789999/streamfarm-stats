@@ -1,13 +1,13 @@
 {
- "updated_utc": "2026-12-08T19:54:49+00:00",
+ "updated_utc": "2026-12-09T04:27:51+00:00",
  "errors": [],
  "tiktok": {
   "followers": 1,
   "likes": 588,
   "posts": 71,
-  "views": 15799,
+  "views": 15807,
   "median": 178,
-  "best": 1252,
+  "best": 1256,
   "over_1k": 1,
   "over_10k": 0,
   "videos": [
@@ -70,7 +70,7 @@
    {
     "id": "7710748098905083149",
     "ts": 1795298449,
-    "views": 1252,
+    "views": 1256,
     "likes": 29,
     "caption": "Amapiano to the world 🎶 Speed can't stop singing in GTA 6 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7710748098905083149"
@@ -126,7 +126,7 @@
    {
     "id": "7711552211976719630",
     "ts": 1795485675,
-    "views": 532,
+    "views": 533,
     "likes": 16,
     "caption": "Kai Cenat's first failed mission in GTA 6 was a plane landing 😭✈️",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7711552211976719630"
@@ -486,7 +486,7 @@
    {
     "id": "7715958923555015949",
     "ts": 1796511700,
-    "views": 9,
+    "views": 10,
     "likes": 0,
     "caption": "60m pro level, 100m not yet 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7715958923555015949"
@@ -550,7 +550,7 @@
    {
     "id": "7716670329774443789",
     "ts": 1796677339,
-    "views": 7,
+    "views": 8,
     "likes": 0,
     "caption": "he just handed him a rolex 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7716670329774443789"
@@ -558,7 +558,7 @@
    {
     "id": "7716700947770084622",
     "ts": 1796684472,
-    "views": 295,
+    "views": 296,
     "likes": 26,
     "caption": "bro skipped class for this 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7716700947770084622"
@@ -580,7 +580,7 @@
     "url": "https://www.tiktok.com/@streamfarmhq/video/7716762652592180494"
    }
   ],
-  "checked_utc": "2026-12-08T19:54:49+00:00"
+  "checked_utc": "2026-12-09T04:27:51+00:00"
  },
  "youtube": {
   "subscribers": null,
