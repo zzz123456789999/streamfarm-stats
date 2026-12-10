@@ -1,13 +1,13 @@
 {
- "updated_utc": "2026-12-09T18:15:01+00:00",
+ "updated_utc": "2026-12-10T07:47:11+00:00",
  "errors": [],
  "tiktok": {
   "followers": 1,
-  "likes": 590,
-  "posts": 71,
-  "views": 15835,
-  "median": 178,
-  "best": 1270,
+  "likes": 624,
+  "posts": 76,
+  "views": 16760,
+  "median": 177,
+  "best": 1276,
   "over_1k": 1,
   "over_10k": 0,
   "videos": [
@@ -62,7 +62,7 @@
    {
     "id": "7710671355368246558",
     "ts": 1795280579,
-    "views": 30,
+    "views": 31,
     "likes": 0,
     "caption": "Kai Cenat was NOT ready for the shark in GTA 6 🦈😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7710671355368246558"
@@ -70,7 +70,7 @@
    {
     "id": "7710748098905083149",
     "ts": 1795298449,
-    "views": 1270,
+    "views": 1276,
     "likes": 31,
     "caption": "Amapiano to the world 🎶 Speed can't stop singing in GTA 6 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7710748098905083149"
@@ -326,7 +326,7 @@
    {
     "id": "7714165269328858398",
     "ts": 1796094071,
-    "views": 262,
+    "views": 263,
     "likes": 12,
     "caption": "bro hasn't slept in 40 hours",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7714165269328858398"
@@ -430,7 +430,7 @@
    {
     "id": "7715216724404096270",
     "ts": 1796338878,
-    "views": 370,
+    "views": 371,
     "likes": 29,
     "caption": "he really kept this secret for years",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7715216724404096270"
@@ -534,7 +534,7 @@
    {
     "id": "7716360905130282271",
     "ts": 1796605285,
-    "views": 182,
+    "views": 183,
     "likes": 5,
     "caption": "bolt really said 5 more years 💀",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7716360905130282271"
@@ -578,9 +578,49 @@
     "likes": 3,
     "caption": "not the squirrel 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7716762652592180494"
+   },
+   {
+    "id": "7717381599557455134",
+    "ts": 1796842935,
+    "views": 263,
+    "likes": 7,
+    "caption": "he's 18 trust 😭",
+    "url": "https://www.tiktok.com/@streamfarmhq/video/7717381599557455134"
+   },
+   {
+    "id": "7717412419059993870",
+    "ts": 1796850105,
+    "views": 112,
+    "likes": 2,
+    "caption": "unc never misses 😭",
+    "url": "https://www.tiktok.com/@streamfarmhq/video/7717412419059993870"
+   },
+   {
+    "id": "7717443279947648270",
+    "ts": 1796857298,
+    "views": 282,
+    "likes": 13,
+    "caption": "unc really came through 😭",
+    "url": "https://www.tiktok.com/@streamfarmhq/video/7717443279947648270"
+   },
+   {
+    "id": "7717474176029707534",
+    "ts": 1796864488,
+    "views": 113,
+    "likes": 8,
+    "caption": "3 months btw 😭",
+    "url": "https://www.tiktok.com/@streamfarmhq/video/7717474176029707534"
+   },
+   {
+    "id": "7717504895733042463",
+    "ts": 1796871649,
+    "views": 145,
+    "likes": 4,
+    "caption": "\"a little bit spicy\" 😭",
+    "url": "https://www.tiktok.com/@streamfarmhq/video/7717504895733042463"
    }
   ],
-  "checked_utc": "2026-12-09T18:15:01+00:00"
+  "checked_utc": "2026-12-10T07:47:11+00:00"
  },
  "youtube": {
   "subscribers": null,
