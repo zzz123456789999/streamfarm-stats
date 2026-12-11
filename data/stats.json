@@ -1,13 +1,13 @@
 {
- "updated_utc": "2026-12-11T15:57:42+00:00",
+ "updated_utc": "2026-12-11T23:02:14+00:00",
  "errors": [],
  "tiktok": {
   "followers": 1,
-  "likes": 625,
+  "likes": 629,
   "posts": 76,
-  "views": 16809,
-  "median": 178,
-  "best": 1292,
+  "views": 16898,
+  "median": 180,
+  "best": 1296,
   "over_1k": 1,
   "over_10k": 0,
   "videos": [
@@ -46,7 +46,7 @@
    {
     "id": "7710430840076979470",
     "ts": 1795224587,
-    "views": 346,
+    "views": 347,
     "likes": 6,
     "caption": "\"There's no way I die like this\" 😭🚁 Speed vs the GTA 6 police helicop...",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7710430840076979470"
@@ -70,7 +70,7 @@
    {
     "id": "7710748098905083149",
     "ts": 1795298449,
-    "views": 1292,
+    "views": 1296,
     "likes": 31,
     "caption": "Amapiano to the world 🎶 Speed can't stop singing in GTA 6 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7710748098905083149"
@@ -110,7 +110,7 @@
    {
     "id": "7711413492015828237",
     "ts": 1795453400,
-    "views": 145,
+    "views": 147,
     "likes": 2,
     "caption": "Part 2: Kai Cenat finally found Bigfoot in GTA 6 and had to RUN 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7711413492015828237"
@@ -126,7 +126,7 @@
    {
     "id": "7711552211976719630",
     "ts": 1795485675,
-    "views": 535,
+    "views": 536,
     "likes": 16,
     "caption": "Kai Cenat's first failed mission in GTA 6 was a plane landing 😭✈️",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7711552211976719630"
@@ -142,7 +142,7 @@
    {
     "id": "7711923298728152351",
     "ts": 1795572068,
-    "views": 303,
+    "views": 304,
     "likes": 5,
     "caption": "\"This is CRAZY\" 😭🏁 Speed's first GTA 6 dirt bike race",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7711923298728152351"
@@ -454,7 +454,7 @@
    {
     "id": "7715634184823295263",
     "ts": 1796436075,
-    "views": 347,
+    "views": 365,
     "likes": 13,
     "caption": "pressure is real now 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7715634184823295263"
@@ -542,7 +542,7 @@
    {
     "id": "7716639457071484174",
     "ts": 1796670166,
-    "views": 283,
+    "views": 285,
     "likes": 14,
     "caption": "chinese kung fu is no joke 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7716639457071484174"
@@ -550,7 +550,7 @@
    {
     "id": "7716670329774443789",
     "ts": 1796677339,
-    "views": 12,
+    "views": 13,
     "likes": 0,
     "caption": "he just handed him a rolex 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7716670329774443789"
@@ -606,7 +606,7 @@
    {
     "id": "7717474176029707534",
     "ts": 1796864488,
-    "views": 113,
+    "views": 114,
     "likes": 8,
     "caption": "3 months btw 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7717474176029707534"
@@ -614,13 +614,13 @@
    {
     "id": "7717504895733042463",
     "ts": 1796871649,
-    "views": 148,
-    "likes": 4,
+    "views": 206,
+    "likes": 8,
     "caption": "\"a little bit spicy\" 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7717504895733042463"
    }
   ],
-  "checked_utc": "2026-12-11T15:57:42+00:00"
+  "checked_utc": "2026-12-11T23:02:14+00:00"
  },
  "youtube": {
   "subscribers": null,
@@ -930,14 +930,14 @@
  },
  "instagram": {
   "followers": 0,
-  "posts": 60,
-  "views": 1354,
-  "median": 120,
-  "best": 177,
+  "posts": 66,
+  "views": 852,
+  "median": 0,
+  "best": 165,
   "over_1k": 0,
   "over_10k": 0,
   "window": "latest 16 reels",
-  "checked_utc": "2026-12-08T18:08:48+00:00"
+  "checked_utc": "2026-12-11T22:45:17+00:00"
  },
  "money": {
   "approved_usd": 0,
