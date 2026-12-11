@@ -1,13 +1,13 @@
 {
- "updated_utc": "2026-12-11T00:53:59+00:00",
+ "updated_utc": "2026-12-11T15:57:42+00:00",
  "errors": [],
  "tiktok": {
   "followers": 1,
   "likes": 625,
   "posts": 76,
-  "views": 16785,
+  "views": 16809,
   "median": 178,
-  "best": 1286,
+  "best": 1292,
   "over_1k": 1,
   "over_10k": 0,
   "videos": [
@@ -46,7 +46,7 @@
    {
     "id": "7710430840076979470",
     "ts": 1795224587,
-    "views": 342,
+    "views": 346,
     "likes": 6,
     "caption": "\"There's no way I die like this\" 😭🚁 Speed vs the GTA 6 police helicop...",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7710430840076979470"
@@ -70,7 +70,7 @@
    {
     "id": "7710748098905083149",
     "ts": 1795298449,
-    "views": 1286,
+    "views": 1292,
     "likes": 31,
     "caption": "Amapiano to the world 🎶 Speed can't stop singing in GTA 6 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7710748098905083149"
@@ -454,7 +454,7 @@
    {
     "id": "7715634184823295263",
     "ts": 1796436075,
-    "views": 342,
+    "views": 347,
     "likes": 13,
     "caption": "pressure is real now 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7715634184823295263"
@@ -542,7 +542,7 @@
    {
     "id": "7716639457071484174",
     "ts": 1796670166,
-    "views": 280,
+    "views": 283,
     "likes": 14,
     "caption": "chinese kung fu is no joke 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7716639457071484174"
@@ -566,7 +566,7 @@
    {
     "id": "7716731846029102349",
     "ts": 1796691662,
-    "views": 282,
+    "views": 283,
     "likes": 14,
     "caption": "number 1 is not even close 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7716731846029102349"
@@ -590,7 +590,7 @@
    {
     "id": "7717412419059993870",
     "ts": 1796850105,
-    "views": 113,
+    "views": 114,
     "likes": 2,
     "caption": "unc never misses 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7717412419059993870"
@@ -598,7 +598,7 @@
    {
     "id": "7717443279947648270",
     "ts": 1796857298,
-    "views": 282,
+    "views": 284,
     "likes": 13,
     "caption": "unc really came through 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7717443279947648270"
@@ -614,13 +614,13 @@
    {
     "id": "7717504895733042463",
     "ts": 1796871649,
-    "views": 146,
+    "views": 148,
     "likes": 4,
     "caption": "\"a little bit spicy\" 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7717504895733042463"
    }
   ],
-  "checked_utc": "2026-12-11T00:53:59+00:00"
+  "checked_utc": "2026-12-11T15:57:42+00:00"
  },
  "youtube": {
   "subscribers": null,
