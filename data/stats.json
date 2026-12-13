@@ -1,11 +1,11 @@
 {
- "updated_utc": "2026-12-13T21:37:15+00:00",
+ "updated_utc": "2026-12-13T22:13:05+00:00",
  "errors": [],
  "tiktok": {
   "followers": 1,
   "likes": 741,
   "posts": 82,
-  "views": 18547,
+  "views": 18549,
   "median": 189,
   "best": 1318,
   "over_1k": 1,
@@ -38,7 +38,7 @@
    {
     "id": "7710392609398656269",
     "ts": 1795215678,
-    "views": 722,
+    "views": 723,
     "likes": 25,
     "caption": "The way Speed reacted to his first GTA 6 cop chase 😭🚨",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7710392609398656269"
@@ -334,7 +334,7 @@
    {
     "id": "7714412891146931469",
     "ts": 1796151729,
-    "views": 265,
+    "views": 266,
     "likes": 18,
     "caption": "loser deletes their whole gta save",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7714412891146931469"
@@ -668,7 +668,7 @@
     "url": "https://www.tiktok.com/@streamfarmhq/video/7718865897376451853"
    }
   ],
-  "checked_utc": "2026-12-13T21:37:15+00:00"
+  "checked_utc": "2026-12-13T22:13:05+00:00"
  },
  "youtube": {
   "subscribers": null,
@@ -985,7 +985,7 @@
   "over_1k": 0,
   "over_10k": 0,
   "window": "latest 12 reels",
-  "checked_utc": "2026-12-13T21:30:59+00:00"
+  "checked_utc": "2026-12-13T22:06:10+00:00"
  },
  "money": {
   "approved_usd": 0,
