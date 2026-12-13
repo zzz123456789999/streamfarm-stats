@@ -1,13 +1,13 @@
 {
- "updated_utc": "2026-12-13T03:06:41+00:00",
+ "updated_utc": "2026-12-13T13:41:20+00:00",
  "errors": [],
  "tiktok": {
   "followers": 1,
-  "likes": 727,
+  "likes": 739,
   "posts": 81,
-  "views": 18117,
-  "median": 185,
-  "best": 1312,
+  "views": 18417,
+  "median": 194,
+  "best": 1316,
   "over_1k": 1,
   "over_10k": 0,
   "videos": [
@@ -70,7 +70,7 @@
    {
     "id": "7710748098905083149",
     "ts": 1795298449,
-    "views": 1312,
+    "views": 1316,
     "likes": 32,
     "caption": "Amapiano to the world 🎶 Speed can't stop singing in GTA 6 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7710748098905083149"
@@ -78,7 +78,7 @@
    {
     "id": "7710794508127964429",
     "ts": 1795309259,
-    "views": 784,
+    "views": 785,
     "likes": 17,
     "caption": "Speed really threw a dead iguana at a random guy in GTA 6 😭🦎",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7710794508127964429"
@@ -254,7 +254,7 @@
    {
     "id": "7713361366110702861",
     "ts": 1795906913,
-    "views": 178,
+    "views": 179,
     "likes": 7,
     "caption": "Speed heard someone screaming for help in GTA 6… it was a BEAR 😭🐻",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7713361366110702861"
@@ -566,7 +566,7 @@
    {
     "id": "7716731846029102349",
     "ts": 1796691662,
-    "views": 284,
+    "views": 285,
     "likes": 14,
     "caption": "number 1 is not even close 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7716731846029102349"
@@ -590,7 +590,7 @@
    {
     "id": "7717412419059993870",
     "ts": 1796850105,
-    "views": 115,
+    "views": 117,
     "likes": 2,
     "caption": "unc never misses 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7717412419059993870"
@@ -622,7 +622,7 @@
    {
     "id": "7718216595734007053",
     "ts": 1797037351,
-    "views": 315,
+    "views": 316,
     "likes": 25,
     "caption": "he tried everything 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7718216595734007053"
@@ -638,7 +638,7 @@
    {
     "id": "7718494813691153678",
     "ts": 1797102134,
-    "views": 273,
+    "views": 275,
     "likes": 21,
     "caption": "who won this? 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7718494813691153678"
@@ -646,7 +646,7 @@
    {
     "id": "7718556551199444238",
     "ts": 1797116509,
-    "views": 288,
+    "views": 289,
     "likes": 27,
     "caption": "he was not ready for this 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7718556551199444238"
@@ -654,13 +654,13 @@
    {
     "id": "7718618296383245598",
     "ts": 1797130880,
-    "views": 6,
-    "likes": 0,
+    "views": 293,
+    "likes": 12,
     "caption": "would you trust this thing? 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7718618296383245598"
    }
   ],
-  "checked_utc": "2026-12-13T03:06:41+00:00"
+  "checked_utc": "2026-12-13T13:41:20+00:00"
  },
  "youtube": {
   "subscribers": null,
