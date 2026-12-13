@@ -1,13 +1,13 @@
 {
- "updated_utc": "2026-12-13T00:21:04+00:00",
+ "updated_utc": "2026-12-13T03:06:41+00:00",
  "errors": [],
  "tiktok": {
   "followers": 1,
-  "likes": 700,
-  "posts": 80,
-  "views": 17811,
-  "median": 184,
-  "best": 1311,
+  "likes": 727,
+  "posts": 81,
+  "views": 18117,
+  "median": 185,
+  "best": 1312,
   "over_1k": 1,
   "over_10k": 0,
   "videos": [
@@ -70,7 +70,7 @@
    {
     "id": "7710748098905083149",
     "ts": 1795298449,
-    "views": 1311,
+    "views": 1312,
     "likes": 32,
     "caption": "Amapiano to the world 🎶 Speed can't stop singing in GTA 6 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7710748098905083149"
@@ -126,7 +126,7 @@
    {
     "id": "7711552211976719630",
     "ts": 1795485675,
-    "views": 538,
+    "views": 539,
     "likes": 16,
     "caption": "Kai Cenat's first failed mission in GTA 6 was a plane landing 😭✈️",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7711552211976719630"
@@ -542,7 +542,7 @@
    {
     "id": "7716639457071484174",
     "ts": 1796670166,
-    "views": 285,
+    "views": 286,
     "likes": 14,
     "caption": "chinese kung fu is no joke 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7716639457071484174"
@@ -582,7 +582,7 @@
    {
     "id": "7717381599557455134",
     "ts": 1796842935,
-    "views": 263,
+    "views": 264,
     "likes": 7,
     "caption": "he's 18 trust 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7717381599557455134"
@@ -630,7 +630,7 @@
    {
     "id": "7718247310097960206",
     "ts": 1797044510,
-    "views": 292,
+    "views": 293,
     "likes": 24,
     "caption": "fake speed got exposed 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7718247310097960206"
@@ -638,7 +638,7 @@
    {
     "id": "7718494813691153678",
     "ts": 1797102134,
-    "views": 262,
+    "views": 273,
     "likes": 21,
     "caption": "who won this? 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7718494813691153678"
@@ -646,13 +646,21 @@
    {
     "id": "7718556551199444238",
     "ts": 1797116509,
-    "views": 4,
-    "likes": 0,
+    "views": 288,
+    "likes": 27,
     "caption": "he was not ready for this 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7718556551199444238"
+   },
+   {
+    "id": "7718618296383245598",
+    "ts": 1797130880,
+    "views": 6,
+    "likes": 0,
+    "caption": "would you trust this thing? 😭",
+    "url": "https://www.tiktok.com/@streamfarmhq/video/7718618296383245598"
    }
   ],
-  "checked_utc": "2026-12-13T00:21:04+00:00"
+  "checked_utc": "2026-12-13T03:06:41+00:00"
  },
  "youtube": {
   "subscribers": null,
@@ -962,14 +970,14 @@
  },
  "instagram": {
   "followers": 0,
-  "posts": 69,
+  "posts": 70,
   "views": 278,
   "median": 0,
   "best": 147,
   "over_1k": 0,
   "over_10k": 0,
   "window": "latest 12 reels",
-  "checked_utc": "2026-12-12T22:05:40+00:00"
+  "checked_utc": "2026-12-13T03:01:34+00:00"
  },
  "money": {
   "approved_usd": 0,
