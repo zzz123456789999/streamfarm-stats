@@ -1,13 +1,13 @@
 {
- "updated_utc": "2026-12-13T13:41:20+00:00",
+ "updated_utc": "2026-12-13T21:37:15+00:00",
  "errors": [],
  "tiktok": {
   "followers": 1,
-  "likes": 739,
-  "posts": 81,
-  "views": 18417,
-  "median": 194,
-  "best": 1316,
+  "likes": 741,
+  "posts": 82,
+  "views": 18547,
+  "median": 189,
+  "best": 1318,
   "over_1k": 1,
   "over_10k": 0,
   "videos": [
@@ -46,7 +46,7 @@
    {
     "id": "7710430840076979470",
     "ts": 1795224587,
-    "views": 350,
+    "views": 352,
     "likes": 6,
     "caption": "\"There's no way I die like this\" 😭🚁 Speed vs the GTA 6 police helicop...",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7710430840076979470"
@@ -70,7 +70,7 @@
    {
     "id": "7710748098905083149",
     "ts": 1795298449,
-    "views": 1316,
+    "views": 1318,
     "likes": 32,
     "caption": "Amapiano to the world 🎶 Speed can't stop singing in GTA 6 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7710748098905083149"
@@ -278,7 +278,7 @@
    {
     "id": "7713732383723326734",
     "ts": 1795993297,
-    "views": 214,
+    "views": 215,
     "likes": 6,
     "caption": "speed really found bigfoot 💀",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7713732383723326734"
@@ -550,7 +550,7 @@
    {
     "id": "7716670329774443789",
     "ts": 1796677339,
-    "views": 13,
+    "views": 15,
     "likes": 0,
     "caption": "he just handed him a rolex 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7716670329774443789"
@@ -558,7 +558,7 @@
    {
     "id": "7716700947770084622",
     "ts": 1796684472,
-    "views": 299,
+    "views": 301,
     "likes": 27,
     "caption": "bro skipped class for this 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7716700947770084622"
@@ -566,7 +566,7 @@
    {
     "id": "7716731846029102349",
     "ts": 1796691662,
-    "views": 285,
+    "views": 287,
     "likes": 14,
     "caption": "number 1 is not even close 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7716731846029102349"
@@ -630,7 +630,7 @@
    {
     "id": "7718247310097960206",
     "ts": 1797044510,
-    "views": 293,
+    "views": 294,
     "likes": 24,
     "caption": "fake speed got exposed 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7718247310097960206"
@@ -646,7 +646,7 @@
    {
     "id": "7718556551199444238",
     "ts": 1797116509,
-    "views": 289,
+    "views": 290,
     "likes": 27,
     "caption": "he was not ready for this 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7718556551199444238"
@@ -654,13 +654,21 @@
    {
     "id": "7718618296383245598",
     "ts": 1797130880,
-    "views": 293,
-    "likes": 12,
+    "views": 299,
+    "likes": 13,
     "caption": "would you trust this thing? 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7718618296383245598"
+   },
+   {
+    "id": "7718865897376451853",
+    "ts": 1797188531,
+    "views": 111,
+    "likes": 1,
+    "caption": "why is it so STICKY 😭",
+    "url": "https://www.tiktok.com/@streamfarmhq/video/7718865897376451853"
    }
   ],
-  "checked_utc": "2026-12-13T13:41:20+00:00"
+  "checked_utc": "2026-12-13T21:37:15+00:00"
  },
  "youtube": {
   "subscribers": null,
@@ -970,14 +978,14 @@
  },
  "instagram": {
   "followers": 0,
-  "posts": 70,
-  "views": 278,
+  "posts": 72,
+  "views": 1,
   "median": 0,
-  "best": 147,
+  "best": 1,
   "over_1k": 0,
   "over_10k": 0,
   "window": "latest 12 reels",
-  "checked_utc": "2026-12-13T03:01:34+00:00"
+  "checked_utc": "2026-12-13T21:30:59+00:00"
  },
  "money": {
   "approved_usd": 0,
