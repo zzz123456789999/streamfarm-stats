@@ -1,13 +1,13 @@
 {
- "updated_utc": "2026-12-14T21:52:08+00:00",
+ "updated_utc": "2026-12-14T22:10:38+00:00",
  "errors": [],
  "tiktok": {
   "followers": 1,
   "likes": 809,
   "posts": 85,
-  "views": 19625,
+  "views": 19628,
   "median": 194,
-  "best": 1340,
+  "best": 1342,
   "over_1k": 1,
   "over_10k": 0,
   "videos": [
@@ -70,7 +70,7 @@
    {
     "id": "7710748098905083149",
     "ts": 1795298449,
-    "views": 1340,
+    "views": 1342,
     "likes": 32,
     "caption": "Amapiano to the world 🎶 Speed can't stop singing in GTA 6 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7710748098905083149"
@@ -686,13 +686,13 @@
    {
     "id": "7719237030273682701",
     "ts": 1797274956,
-    "views": 615,
+    "views": 616,
     "likes": 55,
     "caption": "get up son 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7719237030273682701"
    }
   ],
-  "checked_utc": "2026-12-14T21:52:08+00:00"
+  "checked_utc": "2026-12-14T22:10:38+00:00"
  },
  "youtube": {
   "subscribers": null,
@@ -1009,7 +1009,7 @@
   "over_1k": 0,
   "over_10k": 0,
   "window": "latest 12 reels",
-  "checked_utc": "2026-12-14T19:36:30+00:00"
+  "checked_utc": "2026-12-14T22:05:59+00:00"
  },
  "money": {
   "approved_usd": 0,
