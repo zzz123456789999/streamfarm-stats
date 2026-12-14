@@ -1,12 +1,12 @@
 {
- "updated_utc": "2026-12-13T22:13:05+00:00",
+ "updated_utc": "2026-12-14T02:10:34+00:00",
  "errors": [],
  "tiktok": {
   "followers": 1,
-  "likes": 741,
-  "posts": 82,
-  "views": 18549,
-  "median": 189,
+  "likes": 745,
+  "posts": 83,
+  "views": 18654,
+  "median": 185,
   "best": 1318,
   "over_1k": 1,
   "over_10k": 0,
@@ -334,7 +334,7 @@
    {
     "id": "7714412891146931469",
     "ts": 1796151729,
-    "views": 266,
+    "views": 267,
     "likes": 18,
     "caption": "loser deletes their whole gta save",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7714412891146931469"
@@ -430,7 +430,7 @@
    {
     "id": "7715216724404096270",
     "ts": 1796338878,
-    "views": 373,
+    "views": 374,
     "likes": 29,
     "caption": "he really kept this secret for years",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7715216724404096270"
@@ -542,7 +542,7 @@
    {
     "id": "7716639457071484174",
     "ts": 1796670166,
-    "views": 286,
+    "views": 288,
     "likes": 14,
     "caption": "chinese kung fu is no joke 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7716639457071484174"
@@ -630,7 +630,7 @@
    {
     "id": "7718247310097960206",
     "ts": 1797044510,
-    "views": 294,
+    "views": 296,
     "likes": 24,
     "caption": "fake speed got exposed 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7718247310097960206"
@@ -654,7 +654,7 @@
    {
     "id": "7718618296383245598",
     "ts": 1797130880,
-    "views": 299,
+    "views": 301,
     "likes": 13,
     "caption": "would you trust this thing? 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7718618296383245598"
@@ -666,9 +666,17 @@
     "likes": 1,
     "caption": "why is it so STICKY 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7718865897376451853"
+   },
+   {
+    "id": "7718922733324733727",
+    "ts": 1797201762,
+    "views": 97,
+    "likes": 4,
+    "caption": "bruh this guy😭😭…",
+    "url": "https://www.tiktok.com/@streamfarmhq/video/7718922733324733727"
    }
   ],
-  "checked_utc": "2026-12-13T22:13:05+00:00"
+  "checked_utc": "2026-12-14T02:10:34+00:00"
  },
  "youtube": {
   "subscribers": null,
@@ -985,7 +993,7 @@
   "over_1k": 0,
   "over_10k": 0,
   "window": "latest 12 reels",
-  "checked_utc": "2026-12-13T22:06:10+00:00"
+  "checked_utc": "2026-12-14T02:05:32+00:00"
  },
  "money": {
   "approved_usd": 0,
