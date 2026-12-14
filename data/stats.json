@@ -1,12 +1,12 @@
 {
- "updated_utc": "2026-12-14T02:10:34+00:00",
+ "updated_utc": "2026-12-14T04:44:27+00:00",
  "errors": [],
  "tiktok": {
   "followers": 1,
-  "likes": 745,
-  "posts": 83,
-  "views": 18654,
-  "median": 185,
+  "likes": 754,
+  "posts": 84,
+  "views": 18897,
+  "median": 189,
   "best": 1318,
   "over_1k": 1,
   "over_10k": 0,
@@ -110,7 +110,7 @@
    {
     "id": "7711413492015828237",
     "ts": 1795453400,
-    "views": 147,
+    "views": 148,
     "likes": 2,
     "caption": "Part 2: Kai Cenat finally found Bigfoot in GTA 6 and had to RUN 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7711413492015828237"
@@ -262,7 +262,7 @@
    {
     "id": "7713399662291586318",
     "ts": 1795915822,
-    "views": 367,
+    "views": 368,
     "likes": 19,
     "caption": "Speed found the secret Bigfoot easter egg in GTA 6 and it chased him ...",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7713399662291586318"
@@ -646,7 +646,7 @@
    {
     "id": "7718556551199444238",
     "ts": 1797116509,
-    "views": 290,
+    "views": 291,
     "likes": 27,
     "caption": "he was not ready for this 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7718556551199444238"
@@ -654,7 +654,7 @@
    {
     "id": "7718618296383245598",
     "ts": 1797130880,
-    "views": 301,
+    "views": 302,
     "likes": 13,
     "caption": "would you trust this thing? 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7718618296383245598"
@@ -670,13 +670,21 @@
    {
     "id": "7718922733324733727",
     "ts": 1797201762,
-    "views": 97,
+    "views": 98,
     "likes": 4,
     "caption": "bruh this guy😭😭…",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7718922733324733727"
+   },
+   {
+    "id": "7718989353023835406",
+    "ts": 1797217276,
+    "views": 238,
+    "likes": 9,
+    "caption": "would you eat this? 😭",
+    "url": "https://www.tiktok.com/@streamfarmhq/video/7718989353023835406"
    }
   ],
-  "checked_utc": "2026-12-14T02:10:34+00:00"
+  "checked_utc": "2026-12-14T04:44:27+00:00"
  },
  "youtube": {
   "subscribers": null,
