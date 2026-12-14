@@ -1,13 +1,13 @@
 {
- "updated_utc": "2026-12-14T04:44:27+00:00",
+ "updated_utc": "2026-12-14T19:42:45+00:00",
  "errors": [],
  "tiktok": {
   "followers": 1,
-  "likes": 754,
-  "posts": 84,
-  "views": 18897,
-  "median": 189,
-  "best": 1318,
+  "likes": 765,
+  "posts": 85,
+  "views": 19142,
+  "median": 185,
+  "best": 1336,
   "over_1k": 1,
   "over_10k": 0,
   "videos": [
@@ -70,7 +70,7 @@
    {
     "id": "7710748098905083149",
     "ts": 1795298449,
-    "views": 1318,
+    "views": 1336,
     "likes": 32,
     "caption": "Amapiano to the world 🎶 Speed can't stop singing in GTA 6 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7710748098905083149"
@@ -126,7 +126,7 @@
    {
     "id": "7711552211976719630",
     "ts": 1795485675,
-    "views": 539,
+    "views": 540,
     "likes": 16,
     "caption": "Kai Cenat's first failed mission in GTA 6 was a plane landing 😭✈️",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7711552211976719630"
@@ -166,7 +166,7 @@
    {
     "id": "7712217246382230798",
     "ts": 1795640507,
-    "views": 314,
+    "views": 315,
     "likes": 11,
     "caption": "Speed had a whole biker gang on him in GTA 6 😭🏍️",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7712217246382230798"
@@ -430,7 +430,7 @@
    {
     "id": "7715216724404096270",
     "ts": 1796338878,
-    "views": 374,
+    "views": 375,
     "likes": 29,
     "caption": "he really kept this secret for years",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7715216724404096270"
@@ -510,7 +510,7 @@
    {
     "id": "7716268226115570958",
     "ts": 1796583715,
-    "views": 11,
+    "views": 13,
     "likes": 0,
     "caption": "he said that ain't my baby 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7716268226115570958"
@@ -542,7 +542,7 @@
    {
     "id": "7716639457071484174",
     "ts": 1796670166,
-    "views": 288,
+    "views": 289,
     "likes": 14,
     "caption": "chinese kung fu is no joke 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7716639457071484174"
@@ -558,7 +558,7 @@
    {
     "id": "7716700947770084622",
     "ts": 1796684472,
-    "views": 301,
+    "views": 302,
     "likes": 27,
     "caption": "bro skipped class for this 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7716700947770084622"
@@ -582,7 +582,7 @@
    {
     "id": "7717381599557455134",
     "ts": 1796842935,
-    "views": 264,
+    "views": 265,
     "likes": 7,
     "caption": "he's 18 trust 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7717381599557455134"
@@ -606,7 +606,7 @@
    {
     "id": "7717474176029707534",
     "ts": 1796864488,
-    "views": 115,
+    "views": 116,
     "likes": 8,
     "caption": "3 months btw 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7717474176029707534"
@@ -630,7 +630,7 @@
    {
     "id": "7718247310097960206",
     "ts": 1797044510,
-    "views": 296,
+    "views": 298,
     "likes": 24,
     "caption": "fake speed got exposed 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7718247310097960206"
@@ -654,7 +654,7 @@
    {
     "id": "7718618296383245598",
     "ts": 1797130880,
-    "views": 302,
+    "views": 310,
     "likes": 13,
     "caption": "would you trust this thing? 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7718618296383245598"
@@ -662,7 +662,7 @@
    {
     "id": "7718865897376451853",
     "ts": 1797188531,
-    "views": 111,
+    "views": 133,
     "likes": 1,
     "caption": "why is it so STICKY 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7718865897376451853"
@@ -678,13 +678,21 @@
    {
     "id": "7718989353023835406",
     "ts": 1797217276,
-    "views": 238,
+    "views": 245,
     "likes": 9,
     "caption": "would you eat this? 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7718989353023835406"
+   },
+   {
+    "id": "7719237030273682701",
+    "ts": 1797274956,
+    "views": 179,
+    "likes": 10,
+    "caption": "get up son 😭",
+    "url": "https://www.tiktok.com/@streamfarmhq/video/7719237030273682701"
    }
   ],
-  "checked_utc": "2026-12-14T04:44:27+00:00"
+  "checked_utc": "2026-12-14T19:42:45+00:00"
  },
  "youtube": {
   "subscribers": null,
@@ -994,14 +1002,14 @@
  },
  "instagram": {
   "followers": 0,
-  "posts": 72,
-  "views": 1,
+  "posts": 74,
+  "views": 0,
   "median": 0,
-  "best": 1,
+  "best": 0,
   "over_1k": 0,
   "over_10k": 0,
   "window": "latest 12 reels",
-  "checked_utc": "2026-12-14T02:05:32+00:00"
+  "checked_utc": "2026-12-14T19:36:30+00:00"
  },
  "money": {
   "approved_usd": 0,
