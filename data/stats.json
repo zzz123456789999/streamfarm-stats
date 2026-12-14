@@ -1,13 +1,13 @@
 {
- "updated_utc": "2026-12-14T19:42:45+00:00",
+ "updated_utc": "2026-12-14T21:52:08+00:00",
  "errors": [],
  "tiktok": {
   "followers": 1,
-  "likes": 765,
+  "likes": 809,
   "posts": 85,
-  "views": 19142,
-  "median": 185,
-  "best": 1336,
+  "views": 19625,
+  "median": 194,
+  "best": 1340,
   "over_1k": 1,
   "over_10k": 0,
   "videos": [
@@ -70,7 +70,7 @@
    {
     "id": "7710748098905083149",
     "ts": 1795298449,
-    "views": 1336,
+    "views": 1340,
     "likes": 32,
     "caption": "Amapiano to the world 🎶 Speed can't stop singing in GTA 6 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7710748098905083149"
@@ -430,7 +430,7 @@
    {
     "id": "7715216724404096270",
     "ts": 1796338878,
-    "views": 375,
+    "views": 376,
     "likes": 29,
     "caption": "he really kept this secret for years",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7715216724404096270"
@@ -662,7 +662,7 @@
    {
     "id": "7718865897376451853",
     "ts": 1797188531,
-    "views": 133,
+    "views": 175,
     "likes": 1,
     "caption": "why is it so STICKY 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7718865897376451853"
@@ -686,13 +686,13 @@
    {
     "id": "7719237030273682701",
     "ts": 1797274956,
-    "views": 179,
-    "likes": 10,
+    "views": 615,
+    "likes": 55,
     "caption": "get up son 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7719237030273682701"
    }
   ],
-  "checked_utc": "2026-12-14T19:42:45+00:00"
+  "checked_utc": "2026-12-14T21:52:08+00:00"
  },
  "youtube": {
   "subscribers": null,
