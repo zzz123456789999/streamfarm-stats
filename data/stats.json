@@ -1,11 +1,11 @@
 {
- "updated_utc": "2026-12-14T22:10:38+00:00",
+ "updated_utc": "2026-12-15T02:09:27+00:00",
  "errors": [],
  "tiktok": {
   "followers": 1,
-  "likes": 809,
+  "likes": 829,
   "posts": 85,
-  "views": 19628,
+  "views": 19854,
   "median": 194,
   "best": 1342,
   "over_1k": 1,
@@ -254,7 +254,7 @@
    {
     "id": "7713361366110702861",
     "ts": 1795906913,
-    "views": 179,
+    "views": 180,
     "likes": 7,
     "caption": "Speed heard someone screaming for help in GTA 6… it was a BEAR 😭🐻",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7713361366110702861"
@@ -430,7 +430,7 @@
    {
     "id": "7715216724404096270",
     "ts": 1796338878,
-    "views": 376,
+    "views": 377,
     "likes": 29,
     "caption": "he really kept this secret for years",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7715216724404096270"
@@ -606,7 +606,7 @@
    {
     "id": "7717474176029707534",
     "ts": 1796864488,
-    "views": 116,
+    "views": 117,
     "likes": 8,
     "caption": "3 months btw 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7717474176029707534"
@@ -622,7 +622,7 @@
    {
     "id": "7718216595734007053",
     "ts": 1797037351,
-    "views": 316,
+    "views": 317,
     "likes": 25,
     "caption": "he tried everything 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7718216595734007053"
@@ -654,7 +654,7 @@
    {
     "id": "7718618296383245598",
     "ts": 1797130880,
-    "views": 310,
+    "views": 311,
     "likes": 13,
     "caption": "would you trust this thing? 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7718618296383245598"
@@ -662,7 +662,7 @@
    {
     "id": "7718865897376451853",
     "ts": 1797188531,
-    "views": 175,
+    "views": 176,
     "likes": 1,
     "caption": "why is it so STICKY 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7718865897376451853"
@@ -686,13 +686,13 @@
    {
     "id": "7719237030273682701",
     "ts": 1797274956,
-    "views": 616,
-    "likes": 55,
+    "views": 836,
+    "likes": 75,
     "caption": "get up son 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7719237030273682701"
    }
   ],
-  "checked_utc": "2026-12-14T22:10:38+00:00"
+  "checked_utc": "2026-12-15T02:09:27+00:00"
  },
  "youtube": {
   "subscribers": null,
@@ -1009,7 +1009,7 @@
   "over_1k": 0,
   "over_10k": 0,
   "window": "latest 12 reels",
-  "checked_utc": "2026-12-14T22:05:59+00:00"
+  "checked_utc": "2026-12-15T02:05:49+00:00"
  },
  "money": {
   "approved_usd": 0,
