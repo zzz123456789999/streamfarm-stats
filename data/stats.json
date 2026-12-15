@@ -1,13 +1,13 @@
 {
- "updated_utc": "2026-12-15T02:09:27+00:00",
+ "updated_utc": "2026-12-15T15:52:33+00:00",
  "errors": [],
  "tiktok": {
   "followers": 1,
-  "likes": 829,
-  "posts": 85,
-  "views": 19854,
-  "median": 194,
-  "best": 1342,
+  "likes": 837,
+  "posts": 86,
+  "views": 20034,
+  "median": 189,
+  "best": 1343,
   "over_1k": 1,
   "over_10k": 0,
   "videos": [
@@ -70,7 +70,7 @@
    {
     "id": "7710748098905083149",
     "ts": 1795298449,
-    "views": 1342,
+    "views": 1343,
     "likes": 32,
     "caption": "Amapiano to the world 🎶 Speed can't stop singing in GTA 6 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7710748098905083149"
@@ -126,7 +126,7 @@
    {
     "id": "7711552211976719630",
     "ts": 1795485675,
-    "views": 540,
+    "views": 541,
     "likes": 16,
     "caption": "Kai Cenat's first failed mission in GTA 6 was a plane landing 😭✈️",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7711552211976719630"
@@ -606,7 +606,7 @@
    {
     "id": "7717474176029707534",
     "ts": 1796864488,
-    "views": 117,
+    "views": 118,
     "likes": 8,
     "caption": "3 months btw 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7717474176029707534"
@@ -630,7 +630,7 @@
    {
     "id": "7718247310097960206",
     "ts": 1797044510,
-    "views": 298,
+    "views": 299,
     "likes": 24,
     "caption": "fake speed got exposed 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7718247310097960206"
@@ -646,7 +646,7 @@
    {
     "id": "7718556551199444238",
     "ts": 1797116509,
-    "views": 291,
+    "views": 292,
     "likes": 27,
     "caption": "he was not ready for this 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7718556551199444238"
@@ -654,7 +654,7 @@
    {
     "id": "7718618296383245598",
     "ts": 1797130880,
-    "views": 311,
+    "views": 312,
     "likes": 13,
     "caption": "would you trust this thing? 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7718618296383245598"
@@ -678,7 +678,7 @@
    {
     "id": "7718989353023835406",
     "ts": 1797217276,
-    "views": 245,
+    "views": 246,
     "likes": 9,
     "caption": "would you eat this? 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7718989353023835406"
@@ -686,13 +686,21 @@
    {
     "id": "7719237030273682701",
     "ts": 1797274956,
-    "views": 836,
+    "views": 843,
     "likes": 75,
     "caption": "get up son 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7719237030273682701"
+   },
+   {
+    "id": "7719360283369688333",
+    "ts": 1797303636,
+    "views": 166,
+    "likes": 8,
+    "caption": "this robot has no respect 😭",
+    "url": "https://www.tiktok.com/@streamfarmhq/video/7719360283369688333"
    }
   ],
-  "checked_utc": "2026-12-15T02:09:27+00:00"
+  "checked_utc": "2026-12-15T15:52:33+00:00"
  },
  "youtube": {
   "subscribers": null,
