@@ -1,11 +1,11 @@
 {
- "updated_utc": "2026-12-16T02:24:22+00:00",
+ "updated_utc": "2026-12-16T07:34:40+00:00",
  "errors": [],
  "tiktok": {
   "followers": 2,
   "likes": 838,
   "posts": 86,
-  "views": 20063,
+  "views": 20067,
   "median": 189,
   "best": 1360,
   "over_1k": 1,
@@ -38,7 +38,7 @@
    {
     "id": "7710392609398656269",
     "ts": 1795215678,
-    "views": 723,
+    "views": 724,
     "likes": 25,
     "caption": "The way Speed reacted to his first GTA 6 cop chase 😭🚨",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7710392609398656269"
@@ -422,7 +422,7 @@
    {
     "id": "7715185728195480846",
     "ts": 1796331666,
-    "views": 7,
+    "views": 9,
     "likes": 0,
     "caption": "Speed checked his grades first 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7715185728195480846"
@@ -646,7 +646,7 @@
    {
     "id": "7718556551199444238",
     "ts": 1797116509,
-    "views": 292,
+    "views": 293,
     "likes": 27,
     "caption": "he was not ready for this 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7718556551199444238"
@@ -700,7 +700,7 @@
     "url": "https://www.tiktok.com/@streamfarmhq/video/7719360283369688333"
    }
   ],
-  "checked_utc": "2026-12-16T02:24:22+00:00"
+  "checked_utc": "2026-12-16T07:34:40+00:00"
  },
  "youtube": {
   "subscribers": null,
