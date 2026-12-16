@@ -1,13 +1,13 @@
 {
- "updated_utc": "2026-12-15T15:52:33+00:00",
+ "updated_utc": "2026-12-16T02:24:22+00:00",
  "errors": [],
  "tiktok": {
-  "followers": 1,
-  "likes": 837,
+  "followers": 2,
+  "likes": 838,
   "posts": 86,
-  "views": 20034,
+  "views": 20063,
   "median": 189,
-  "best": 1343,
+  "best": 1360,
   "over_1k": 1,
   "over_10k": 0,
   "videos": [
@@ -46,7 +46,7 @@
    {
     "id": "7710430840076979470",
     "ts": 1795224587,
-    "views": 352,
+    "views": 353,
     "likes": 6,
     "caption": "\"There's no way I die like this\" 😭🚁 Speed vs the GTA 6 police helicop...",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7710430840076979470"
@@ -70,8 +70,8 @@
    {
     "id": "7710748098905083149",
     "ts": 1795298449,
-    "views": 1343,
-    "likes": 32,
+    "views": 1360,
+    "likes": 33,
     "caption": "Amapiano to the world 🎶 Speed can't stop singing in GTA 6 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7710748098905083149"
    },
@@ -142,7 +142,7 @@
    {
     "id": "7711923298728152351",
     "ts": 1795572068,
-    "views": 304,
+    "views": 306,
     "likes": 5,
     "caption": "\"This is CRAZY\" 😭🏁 Speed's first GTA 6 dirt bike race",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7711923298728152351"
@@ -654,7 +654,7 @@
    {
     "id": "7718618296383245598",
     "ts": 1797130880,
-    "views": 312,
+    "views": 313,
     "likes": 13,
     "caption": "would you trust this thing? 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7718618296383245598"
@@ -662,7 +662,7 @@
    {
     "id": "7718865897376451853",
     "ts": 1797188531,
-    "views": 176,
+    "views": 177,
     "likes": 1,
     "caption": "why is it so STICKY 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7718865897376451853"
@@ -670,7 +670,7 @@
    {
     "id": "7718922733324733727",
     "ts": 1797201762,
-    "views": 98,
+    "views": 99,
     "likes": 4,
     "caption": "bruh this guy😭😭…",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7718922733324733727"
@@ -678,7 +678,7 @@
    {
     "id": "7718989353023835406",
     "ts": 1797217276,
-    "views": 246,
+    "views": 248,
     "likes": 9,
     "caption": "would you eat this? 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7718989353023835406"
@@ -686,7 +686,7 @@
    {
     "id": "7719237030273682701",
     "ts": 1797274956,
-    "views": 843,
+    "views": 844,
     "likes": 75,
     "caption": "get up son 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7719237030273682701"
@@ -694,13 +694,13 @@
    {
     "id": "7719360283369688333",
     "ts": 1797303636,
-    "views": 166,
+    "views": 169,
     "likes": 8,
     "caption": "this robot has no respect 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7719360283369688333"
    }
   ],
-  "checked_utc": "2026-12-15T15:52:33+00:00"
+  "checked_utc": "2026-12-16T02:24:22+00:00"
  },
  "youtube": {
   "subscribers": null,
@@ -1010,14 +1010,14 @@
  },
  "instagram": {
   "followers": 0,
-  "posts": 74,
+  "posts": 75,
   "views": 0,
   "median": 0,
   "best": 0,
   "over_1k": 0,
   "over_10k": 0,
   "window": "latest 12 reels",
-  "checked_utc": "2026-12-15T02:05:49+00:00"
+  "checked_utc": "2026-12-16T02:24:03+00:00"
  },
  "money": {
   "approved_usd": 0,
