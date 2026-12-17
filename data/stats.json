@@ -1,13 +1,13 @@
 {
- "updated_utc": "2026-12-17T06:46:32+00:00",
+ "updated_utc": "2026-12-17T13:54:21+00:00",
  "errors": [],
  "tiktok": {
-  "followers": 3,
-  "likes": 887,
+  "followers": 4,
+  "likes": 899,
   "posts": 88,
-  "views": 21845,
+  "views": 22457,
   "median": 194,
-  "best": 1444,
+  "best": 2044,
   "over_1k": 2,
   "over_10k": 0,
   "videos": [
@@ -54,7 +54,7 @@
    {
     "id": "7710454220574543118",
     "ts": 1795230032,
-    "views": 766,
+    "views": 767,
     "likes": 29,
     "caption": "Speed had to lock in after running into a gator in GTA 6 🐊",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7710454220574543118"
@@ -70,7 +70,7 @@
    {
     "id": "7710748098905083149",
     "ts": 1795298449,
-    "views": 1376,
+    "views": 1378,
     "likes": 34,
     "caption": "Amapiano to the world 🎶 Speed can't stop singing in GTA 6 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7710748098905083149"
@@ -430,7 +430,7 @@
    {
     "id": "7715216724404096270",
     "ts": 1796338878,
-    "views": 379,
+    "views": 380,
     "likes": 29,
     "caption": "he really kept this secret for years",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7715216724404096270"
@@ -694,7 +694,7 @@
    {
     "id": "7719360283369688333",
     "ts": 1797303636,
-    "views": 179,
+    "views": 182,
     "likes": 8,
     "caption": "this robot has no respect 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7719360283369688333"
@@ -702,21 +702,21 @@
    {
     "id": "7719979193127193870",
     "ts": 1797447755,
-    "views": 1444,
-    "likes": 32,
+    "views": 2044,
+    "likes": 44,
     "caption": "somebody turn it OFF 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7719979193127193870"
    },
    {
     "id": "7720102470470405389",
     "ts": 1797476437,
-    "views": 274,
+    "views": 279,
     "likes": 16,
     "caption": "imagine if it cracked 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7720102470470405389"
    }
   ],
-  "checked_utc": "2026-12-17T06:46:32+00:00"
+  "checked_utc": "2026-12-17T13:54:21+00:00"
  },
  "youtube": {
   "subscribers": null,
