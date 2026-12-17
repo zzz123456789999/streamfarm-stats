@@ -1,13 +1,13 @@
 {
- "updated_utc": "2026-12-17T13:54:21+00:00",
+ "updated_utc": "2026-12-17T18:45:36+00:00",
  "errors": [],
  "tiktok": {
-  "followers": 4,
-  "likes": 899,
+  "followers": 5,
+  "likes": 906,
   "posts": 88,
-  "views": 22457,
+  "views": 23341,
   "median": 194,
-  "best": 2044,
+  "best": 2921,
   "over_1k": 2,
   "over_10k": 0,
   "videos": [
@@ -70,7 +70,7 @@
    {
     "id": "7710748098905083149",
     "ts": 1795298449,
-    "views": 1378,
+    "views": 1379,
     "likes": 34,
     "caption": "Amapiano to the world 🎶 Speed can't stop singing in GTA 6 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7710748098905083149"
@@ -430,7 +430,7 @@
    {
     "id": "7715216724404096270",
     "ts": 1796338878,
-    "views": 380,
+    "views": 381,
     "likes": 29,
     "caption": "he really kept this secret for years",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7715216724404096270"
@@ -630,7 +630,7 @@
    {
     "id": "7718247310097960206",
     "ts": 1797044510,
-    "views": 302,
+    "views": 303,
     "likes": 24,
     "caption": "fake speed got exposed 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7718247310097960206"
@@ -686,7 +686,7 @@
    {
     "id": "7719237030273682701",
     "ts": 1797274956,
-    "views": 852,
+    "views": 853,
     "likes": 75,
     "caption": "get up son 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7719237030273682701"
@@ -702,21 +702,21 @@
    {
     "id": "7719979193127193870",
     "ts": 1797447755,
-    "views": 2044,
-    "likes": 44,
+    "views": 2921,
+    "likes": 51,
     "caption": "somebody turn it OFF 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7719979193127193870"
    },
    {
     "id": "7720102470470405389",
     "ts": 1797476437,
-    "views": 279,
+    "views": 282,
     "likes": 16,
     "caption": "imagine if it cracked 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7720102470470405389"
    }
   ],
-  "checked_utc": "2026-12-17T13:54:21+00:00"
+  "checked_utc": "2026-12-17T18:45:36+00:00"
  },
  "youtube": {
   "subscribers": null,
