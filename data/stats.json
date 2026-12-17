@@ -1,13 +1,13 @@
 {
- "updated_utc": "2026-12-17T00:41:17+00:00",
+ "updated_utc": "2026-12-17T04:50:19+00:00",
  "errors": [],
  "tiktok": {
   "followers": 3,
-  "likes": 867,
-  "posts": 87,
-  "views": 21240,
+  "likes": 887,
+  "posts": 88,
+  "views": 21698,
   "median": 194,
-  "best": 1375,
+  "best": 1376,
   "over_1k": 2,
   "over_10k": 0,
   "videos": [
@@ -70,7 +70,7 @@
    {
     "id": "7710748098905083149",
     "ts": 1795298449,
-    "views": 1375,
+    "views": 1376,
     "likes": 34,
     "caption": "Amapiano to the world 🎶 Speed can't stop singing in GTA 6 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7710748098905083149"
@@ -686,7 +686,7 @@
    {
     "id": "7719237030273682701",
     "ts": 1797274956,
-    "views": 851,
+    "views": 852,
     "likes": 75,
     "caption": "get up son 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7719237030273682701"
@@ -694,7 +694,7 @@
    {
     "id": "7719360283369688333",
     "ts": 1797303636,
-    "views": 178,
+    "views": 179,
     "likes": 8,
     "caption": "this robot has no respect 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7719360283369688333"
@@ -702,13 +702,21 @@
    {
     "id": "7719979193127193870",
     "ts": 1797447755,
-    "views": 1117,
-    "likes": 28,
+    "views": 1300,
+    "likes": 32,
     "caption": "somebody turn it OFF 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7719979193127193870"
+   },
+   {
+    "id": "7720102470470405389",
+    "ts": 1797476437,
+    "views": 272,
+    "likes": 16,
+    "caption": "imagine if it cracked 😭",
+    "url": "https://www.tiktok.com/@streamfarmhq/video/7720102470470405389"
    }
   ],
-  "checked_utc": "2026-12-17T00:41:17+00:00"
+  "checked_utc": "2026-12-17T04:50:19+00:00"
  },
  "youtube": {
   "subscribers": null,
@@ -1018,14 +1026,14 @@
  },
  "instagram": {
   "followers": 0,
-  "posts": 75,
+  "posts": 77,
   "views": 0,
   "median": 0,
   "best": 0,
   "over_1k": 0,
   "over_10k": 0,
   "window": "latest 12 reels",
-  "checked_utc": "2026-12-16T02:24:03+00:00"
+  "checked_utc": "2026-12-17T04:46:19+00:00"
  },
  "money": {
   "approved_usd": 0,
