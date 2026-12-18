@@ -1,13 +1,13 @@
 {
- "updated_utc": "2026-12-18T01:52:21+00:00",
+ "updated_utc": "2026-12-18T07:31:52+00:00",
  "errors": [],
  "tiktok": {
-  "followers": 5,
-  "likes": 938,
-  "posts": 89,
-  "views": 24788,
+  "followers": 7,
+  "likes": 948,
+  "posts": 90,
+  "views": 25494,
   "median": 194,
-  "best": 3036,
+  "best": 3039,
   "over_1k": 3,
   "over_10k": 0,
   "videos": [
@@ -70,7 +70,7 @@
    {
     "id": "7710748098905083149",
     "ts": 1795298449,
-    "views": 1384,
+    "views": 1385,
     "likes": 34,
     "caption": "Amapiano to the world 🎶 Speed can't stop singing in GTA 6 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7710748098905083149"
@@ -430,7 +430,7 @@
    {
     "id": "7715216724404096270",
     "ts": 1796338878,
-    "views": 382,
+    "views": 383,
     "likes": 29,
     "caption": "he really kept this secret for years",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7715216724404096270"
@@ -630,7 +630,7 @@
    {
     "id": "7718247310097960206",
     "ts": 1797044510,
-    "views": 304,
+    "views": 305,
     "likes": 24,
     "caption": "fake speed got exposed 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7718247310097960206"
@@ -702,7 +702,7 @@
    {
     "id": "7719979193127193870",
     "ts": 1797447755,
-    "views": 3036,
+    "views": 3039,
     "likes": 52,
     "caption": "somebody turn it OFF 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7719979193127193870"
@@ -710,7 +710,7 @@
    {
     "id": "7720102470470405389",
     "ts": 1797476437,
-    "views": 288,
+    "views": 291,
     "likes": 17,
     "caption": "imagine if it cracked 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7720102470470405389"
@@ -718,13 +718,21 @@
    {
     "id": "7720350097581624589",
     "ts": 1797534094,
-    "views": 1314,
-    "likes": 30,
+    "views": 1943,
+    "likes": 40,
     "caption": "it even did the BACKFLIP 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7720350097581624589"
+   },
+   {
+    "id": "7720473512095337741",
+    "ts": 1797562833,
+    "views": 68,
+    "likes": 0,
+    "caption": "how did he even win this 😭",
+    "url": "https://www.tiktok.com/@streamfarmhq/video/7720473512095337741"
    }
   ],
-  "checked_utc": "2026-12-18T01:52:21+00:00"
+  "checked_utc": "2026-12-18T07:31:52+00:00"
  },
  "youtube": {
   "subscribers": null,
