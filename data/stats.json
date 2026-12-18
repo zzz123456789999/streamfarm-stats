@@ -1,20 +1,20 @@
 {
- "updated_utc": "2026-12-18T14:30:42+00:00",
+ "updated_utc": "2026-12-18T19:22:48+00:00",
  "errors": [],
  "tiktok": {
   "followers": 6,
-  "likes": 979,
-  "posts": 90,
-  "views": 27657,
+  "likes": 981,
+  "posts": 91,
+  "views": 27797,
   "median": 194,
-  "best": 4073,
+  "best": 4112,
   "over_1k": 3,
   "over_10k": 0,
   "videos": [
    {
     "id": "7709609257066351903",
     "ts": 1795033306,
-    "views": 27,
+    "views": 28,
     "likes": 0,
     "caption": "Speed and Expedia just surprised this fan with $10,000 for Hong Kong ...",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7709609257066351903"
@@ -70,7 +70,7 @@
    {
     "id": "7710748098905083149",
     "ts": 1795298449,
-    "views": 1387,
+    "views": 1389,
     "likes": 34,
     "caption": "Amapiano to the world 🎶 Speed can't stop singing in GTA 6 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7710748098905083149"
@@ -702,7 +702,7 @@
    {
     "id": "7719979193127193870",
     "ts": 1797447755,
-    "views": 3042,
+    "views": 3048,
     "likes": 53,
     "caption": "somebody turn it OFF 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7719979193127193870"
@@ -718,21 +718,29 @@
    {
     "id": "7720350097581624589",
     "ts": 1797534094,
-    "views": 4073,
-    "likes": 70,
+    "views": 4112,
+    "likes": 71,
     "caption": "it even did the BACKFLIP 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7720350097581624589"
    },
    {
     "id": "7720473512095337741",
     "ts": 1797562833,
-    "views": 96,
-    "likes": 0,
+    "views": 119,
+    "likes": 1,
     "caption": "how did he even win this 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7720473512095337741"
+   },
+   {
+    "id": "7720721099864034573",
+    "ts": 1797620492,
+    "views": 69,
+    "likes": 0,
+    "caption": "the stairs were right there 😭",
+    "url": "https://www.tiktok.com/@streamfarmhq/video/7720721099864034573"
    }
   ],
-  "checked_utc": "2026-12-18T14:30:42+00:00"
+  "checked_utc": "2026-12-18T19:22:48+00:00"
  },
  "youtube": {
   "subscribers": null,
