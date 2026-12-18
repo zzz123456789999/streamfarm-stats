@@ -1,11 +1,11 @@
 {
- "updated_utc": "2026-12-17T23:18:25+00:00",
+ "updated_utc": "2026-12-18T01:52:21+00:00",
  "errors": [],
  "tiktok": {
   "followers": 5,
-  "likes": 933,
+  "likes": 938,
   "posts": 89,
-  "views": 24514,
+  "views": 24788,
   "median": 194,
   "best": 3036,
   "over_1k": 3,
@@ -710,7 +710,7 @@
    {
     "id": "7720102470470405389",
     "ts": 1797476437,
-    "views": 287,
+    "views": 288,
     "likes": 17,
     "caption": "imagine if it cracked 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7720102470470405389"
@@ -718,13 +718,13 @@
    {
     "id": "7720350097581624589",
     "ts": 1797534094,
-    "views": 1041,
-    "likes": 25,
+    "views": 1314,
+    "likes": 30,
     "caption": "it even did the BACKFLIP 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7720350097581624589"
    }
   ],
-  "checked_utc": "2026-12-17T23:18:25+00:00"
+  "checked_utc": "2026-12-18T01:52:21+00:00"
  },
  "youtube": {
   "subscribers": null,
