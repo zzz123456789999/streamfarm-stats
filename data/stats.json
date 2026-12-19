@@ -1,13 +1,13 @@
 {
- "updated_utc": "2026-12-18T22:56:49+00:00",
+ "updated_utc": "2026-12-19T01:50:43+00:00",
  "errors": [],
  "tiktok": {
   "followers": 6,
-  "likes": 982,
+  "likes": 983,
   "posts": 91,
-  "views": 27842,
+  "views": 27857,
   "median": 194,
-  "best": 4122,
+  "best": 4123,
   "over_1k": 3,
   "over_10k": 0,
   "videos": [
@@ -710,7 +710,7 @@
    {
     "id": "7720102470470405389",
     "ts": 1797476437,
-    "views": 291,
+    "views": 292,
     "likes": 17,
     "caption": "imagine if it cracked 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7720102470470405389"
@@ -718,7 +718,7 @@
    {
     "id": "7720350097581624589",
     "ts": 1797534094,
-    "views": 4122,
+    "views": 4123,
     "likes": 71,
     "caption": "it even did the BACKFLIP 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7720350097581624589"
@@ -726,21 +726,21 @@
    {
     "id": "7720473512095337741",
     "ts": 1797562833,
-    "views": 138,
-    "likes": 1,
+    "views": 148,
+    "likes": 2,
     "caption": "how did he even win this 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7720473512095337741"
    },
    {
     "id": "7720721099864034573",
     "ts": 1797620492,
-    "views": 84,
+    "views": 87,
     "likes": 1,
     "caption": "the stairs were right there 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7720721099864034573"
    }
   ],
-  "checked_utc": "2026-12-18T22:56:49+00:00"
+  "checked_utc": "2026-12-19T01:50:43+00:00"
  },
  "youtube": {
   "subscribers": null,
