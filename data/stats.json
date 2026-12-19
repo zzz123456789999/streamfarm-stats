@@ -1,11 +1,11 @@
 {
- "updated_utc": "2026-12-19T20:43:25+00:00",
+ "updated_utc": "2026-12-19T23:39:24+00:00",
  "errors": [],
  "tiktok": {
   "followers": 6,
-  "likes": 985,
+  "likes": 986,
   "posts": 93,
-  "views": 28102,
+  "views": 28116,
   "median": 185,
   "best": 4132,
   "over_1k": 3,
@@ -70,8 +70,8 @@
    {
     "id": "7710748098905083149",
     "ts": 1795298449,
-    "views": 1398,
-    "likes": 34,
+    "views": 1401,
+    "likes": 35,
     "caption": "Amapiano to the world 🎶 Speed can't stop singing in GTA 6 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7710748098905083149"
    },
@@ -430,7 +430,7 @@
    {
     "id": "7715216724404096270",
     "ts": 1796338878,
-    "views": 383,
+    "views": 384,
     "likes": 29,
     "caption": "he really kept this secret for years",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7715216724404096270"
@@ -574,7 +574,7 @@
    {
     "id": "7716762652592180494",
     "ts": 1796698833,
-    "views": 92,
+    "views": 93,
     "likes": 3,
     "caption": "not the squirrel 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7716762652592180494"
@@ -622,7 +622,7 @@
    {
     "id": "7718216595734007053",
     "ts": 1797037351,
-    "views": 318,
+    "views": 319,
     "likes": 25,
     "caption": "he tried everything 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7718216595734007053"
@@ -734,7 +734,7 @@
    {
     "id": "7720721099864034573",
     "ts": 1797620492,
-    "views": 95,
+    "views": 97,
     "likes": 1,
     "caption": "the stairs were right there 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7720721099864034573"
@@ -742,7 +742,7 @@
    {
     "id": "7720844620866817294",
     "ts": 1797649235,
-    "views": 151,
+    "views": 155,
     "likes": 1,
     "caption": "who's actually stronger? 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7720844620866817294"
@@ -750,13 +750,13 @@
    {
     "id": "7721092244547112206",
     "ts": 1797706888,
-    "views": 53,
+    "views": 55,
     "likes": 1,
     "caption": "am i about to die?? 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7721092244547112206"
    }
   ],
-  "checked_utc": "2026-12-19T20:43:25+00:00"
+  "checked_utc": "2026-12-19T23:39:24+00:00"
  },
  "youtube": {
   "subscribers": null,
