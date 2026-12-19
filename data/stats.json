@@ -1,13 +1,13 @@
 {
- "updated_utc": "2026-12-19T07:14:35+00:00",
+ "updated_utc": "2026-12-19T13:26:51+00:00",
  "errors": [],
  "tiktok": {
   "followers": 6,
   "likes": 984,
   "posts": 92,
-  "views": 27996,
+  "views": 28014,
   "median": 189,
-  "best": 4125,
+  "best": 4130,
   "over_1k": 3,
   "over_10k": 0,
   "videos": [
@@ -70,7 +70,7 @@
    {
     "id": "7710748098905083149",
     "ts": 1795298449,
-    "views": 1393,
+    "views": 1398,
     "likes": 34,
     "caption": "Amapiano to the world 🎶 Speed can't stop singing in GTA 6 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7710748098905083149"
@@ -718,7 +718,7 @@
    {
     "id": "7720350097581624589",
     "ts": 1797534094,
-    "views": 4125,
+    "views": 4130,
     "likes": 71,
     "caption": "it even did the BACKFLIP 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7720350097581624589"
@@ -726,7 +726,7 @@
    {
     "id": "7720473512095337741",
     "ts": 1797562833,
-    "views": 152,
+    "views": 153,
     "likes": 2,
     "caption": "how did he even win this 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7720473512095337741"
@@ -742,13 +742,13 @@
    {
     "id": "7720844620866817294",
     "ts": 1797649235,
-    "views": 125,
+    "views": 132,
     "likes": 1,
     "caption": "who's actually stronger? 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7720844620866817294"
    }
   ],
-  "checked_utc": "2026-12-19T07:14:35+00:00"
+  "checked_utc": "2026-12-19T13:26:51+00:00"
  },
  "youtube": {
   "subscribers": null,
