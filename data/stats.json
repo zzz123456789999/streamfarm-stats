@@ -1,13 +1,13 @@
 {
- "updated_utc": "2026-12-19T01:50:43+00:00",
+ "updated_utc": "2026-12-19T07:14:35+00:00",
  "errors": [],
  "tiktok": {
   "followers": 6,
-  "likes": 983,
-  "posts": 91,
-  "views": 27857,
-  "median": 194,
-  "best": 4123,
+  "likes": 984,
+  "posts": 92,
+  "views": 27996,
+  "median": 189,
+  "best": 4125,
   "over_1k": 3,
   "over_10k": 0,
   "videos": [
@@ -70,7 +70,7 @@
    {
     "id": "7710748098905083149",
     "ts": 1795298449,
-    "views": 1389,
+    "views": 1393,
     "likes": 34,
     "caption": "Amapiano to the world 🎶 Speed can't stop singing in GTA 6 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7710748098905083149"
@@ -126,7 +126,7 @@
    {
     "id": "7711552211976719630",
     "ts": 1795485675,
-    "views": 541,
+    "views": 542,
     "likes": 16,
     "caption": "Kai Cenat's first failed mission in GTA 6 was a plane landing 😭✈️",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7711552211976719630"
@@ -702,7 +702,7 @@
    {
     "id": "7719979193127193870",
     "ts": 1797447755,
-    "views": 3049,
+    "views": 3050,
     "likes": 53,
     "caption": "somebody turn it OFF 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7719979193127193870"
@@ -718,7 +718,7 @@
    {
     "id": "7720350097581624589",
     "ts": 1797534094,
-    "views": 4123,
+    "views": 4125,
     "likes": 71,
     "caption": "it even did the BACKFLIP 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7720350097581624589"
@@ -726,7 +726,7 @@
    {
     "id": "7720473512095337741",
     "ts": 1797562833,
-    "views": 148,
+    "views": 152,
     "likes": 2,
     "caption": "how did he even win this 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7720473512095337741"
@@ -734,13 +734,21 @@
    {
     "id": "7720721099864034573",
     "ts": 1797620492,
-    "views": 87,
+    "views": 89,
     "likes": 1,
     "caption": "the stairs were right there 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7720721099864034573"
+   },
+   {
+    "id": "7720844620866817294",
+    "ts": 1797649235,
+    "views": 125,
+    "likes": 1,
+    "caption": "who's actually stronger? 😭",
+    "url": "https://www.tiktok.com/@streamfarmhq/video/7720844620866817294"
    }
   ],
-  "checked_utc": "2026-12-19T01:50:43+00:00"
+  "checked_utc": "2026-12-19T07:14:35+00:00"
  },
  "youtube": {
   "subscribers": null,
