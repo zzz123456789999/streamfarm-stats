@@ -1,13 +1,13 @@
 {
- "updated_utc": "2026-12-19T17:45:45+00:00",
+ "updated_utc": "2026-12-19T20:43:25+00:00",
  "errors": [],
  "tiktok": {
   "followers": 6,
-  "likes": 984,
-  "posts": 92,
-  "views": 28027,
-  "median": 189,
-  "best": 4131,
+  "likes": 985,
+  "posts": 93,
+  "views": 28102,
+  "median": 185,
+  "best": 4132,
   "over_1k": 3,
   "over_10k": 0,
   "videos": [
@@ -230,7 +230,7 @@
    {
     "id": "7712634702804290830",
     "ts": 1795737716,
-    "views": 499,
+    "views": 500,
     "likes": 18,
     "caption": "Speed was winning the $1M GTA 6 race vs Kai Cenat and started talking...",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7712634702804290830"
@@ -718,7 +718,7 @@
    {
     "id": "7720350097581624589",
     "ts": 1797534094,
-    "views": 4131,
+    "views": 4132,
     "likes": 71,
     "caption": "it even did the BACKFLIP 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7720350097581624589"
@@ -734,7 +734,7 @@
    {
     "id": "7720721099864034573",
     "ts": 1797620492,
-    "views": 89,
+    "views": 95,
     "likes": 1,
     "caption": "the stairs were right there 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7720721099864034573"
@@ -742,13 +742,21 @@
    {
     "id": "7720844620866817294",
     "ts": 1797649235,
-    "views": 137,
+    "views": 151,
     "likes": 1,
     "caption": "who's actually stronger? 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7720844620866817294"
+   },
+   {
+    "id": "7721092244547112206",
+    "ts": 1797706888,
+    "views": 53,
+    "likes": 1,
+    "caption": "am i about to die?? 😭",
+    "url": "https://www.tiktok.com/@streamfarmhq/video/7721092244547112206"
    }
   ],
-  "checked_utc": "2026-12-19T17:45:45+00:00"
+  "checked_utc": "2026-12-19T20:43:25+00:00"
  },
  "youtube": {
   "subscribers": null,
