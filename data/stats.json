@@ -1,11 +1,11 @@
 {
- "updated_utc": "2026-12-20T08:53:15+00:00",
+ "updated_utc": "2026-12-20T14:58:40+00:00",
  "errors": [],
  "tiktok": {
   "followers": 6,
   "likes": 986,
   "posts": 93,
-  "views": 28148,
+  "views": 28157,
   "median": 185,
   "best": 4133,
   "over_1k": 3,
@@ -70,7 +70,7 @@
    {
     "id": "7710748098905083149",
     "ts": 1795298449,
-    "views": 1403,
+    "views": 1408,
     "likes": 35,
     "caption": "Amapiano to the world 🎶 Speed can't stop singing in GTA 6 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7710748098905083149"
@@ -430,7 +430,7 @@
    {
     "id": "7715216724404096270",
     "ts": 1796338878,
-    "views": 386,
+    "views": 388,
     "likes": 29,
     "caption": "he really kept this secret for years",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7715216724404096270"
@@ -558,7 +558,7 @@
    {
     "id": "7716700947770084622",
     "ts": 1796684472,
-    "views": 302,
+    "views": 303,
     "likes": 27,
     "caption": "bro skipped class for this 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7716700947770084622"
@@ -654,7 +654,7 @@
    {
     "id": "7718618296383245598",
     "ts": 1797130880,
-    "views": 315,
+    "views": 316,
     "likes": 13,
     "caption": "would you trust this thing? 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7718618296383245598"
@@ -756,7 +756,7 @@
     "url": "https://www.tiktok.com/@streamfarmhq/video/7721092244547112206"
    }
   ],
-  "checked_utc": "2026-12-20T08:53:15+00:00"
+  "checked_utc": "2026-12-20T14:58:40+00:00"
  },
  "youtube": {
   "subscribers": null,
