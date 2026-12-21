@@ -1,15 +1,13 @@
 {
- "updated_utc": "2026-12-21T08:06:41+00:00",
- "errors": [
-  "YouTube: Command '['C:\\\\Users\\\\user\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python312\\\\python.exe', '-m', 'yt_dlp', '--no-warnings', '--skip-download', '--print', '%(view_count)s|%(timestamp)s|%(title)s', 'https://www.youtube.com/shorts/TNVZBEVtC8Q']' timed out after -1525.0319999999992 seconds"
- ],
+ "updated_utc": "2026-12-21T11:35:35+00:00",
+ "errors": [],
  "tiktok": {
   "followers": 6,
   "likes": 986,
   "posts": 93,
-  "views": 28180,
+  "views": 28183,
   "median": 185,
-  "best": 4141,
+  "best": 4142,
   "over_1k": 3,
   "over_10k": 0,
   "videos": [
@@ -72,7 +70,7 @@
    {
     "id": "7710748098905083149",
     "ts": 1795298449,
-    "views": 1416,
+    "views": 1418,
     "likes": 35,
     "caption": "Amapiano to the world 🎶 Speed can't stop singing in GTA 6 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7710748098905083149"
@@ -720,7 +718,7 @@
    {
     "id": "7720350097581624589",
     "ts": 1797534094,
-    "views": 4141,
+    "views": 4142,
     "likes": 71,
     "caption": "it even did the BACKFLIP 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7720350097581624589"
@@ -758,7 +756,7 @@
     "url": "https://www.tiktok.com/@streamfarmhq/video/7721092244547112206"
    }
   ],
-  "checked_utc": "2026-12-21T08:06:41+00:00"
+  "checked_utc": "2026-12-21T11:35:35+00:00"
  },
  "youtube": {
   "subscribers": null,
@@ -1068,14 +1066,14 @@
  },
  "instagram": {
   "followers": 0,
-  "posts": 78,
+  "posts": 82,
   "views": 0,
   "median": 0,
   "best": 0,
   "over_1k": 0,
   "over_10k": 0,
   "window": "latest 12 reels",
-  "checked_utc": "2026-12-17T23:11:21+00:00"
+  "checked_utc": "2026-12-21T11:05:36+00:00"
  },
  "money": {
   "approved_usd": 0,
