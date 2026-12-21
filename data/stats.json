@@ -1,13 +1,13 @@
 {
- "updated_utc": "2026-12-21T11:35:35+00:00",
+ "updated_utc": "2026-12-21T18:02:02+00:00",
  "errors": [],
  "tiktok": {
   "followers": 6,
   "likes": 986,
   "posts": 93,
-  "views": 28183,
+  "views": 28193,
   "median": 185,
-  "best": 4142,
+  "best": 4147,
   "over_1k": 3,
   "over_10k": 0,
   "videos": [
@@ -62,7 +62,7 @@
    {
     "id": "7710671355368246558",
     "ts": 1795280579,
-    "views": 31,
+    "views": 32,
     "likes": 0,
     "caption": "Kai Cenat was NOT ready for the shark in GTA 6 🦈😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7710671355368246558"
@@ -70,7 +70,7 @@
    {
     "id": "7710748098905083149",
     "ts": 1795298449,
-    "views": 1418,
+    "views": 1420,
     "likes": 35,
     "caption": "Amapiano to the world 🎶 Speed can't stop singing in GTA 6 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7710748098905083149"
@@ -622,7 +622,7 @@
    {
     "id": "7718216595734007053",
     "ts": 1797037351,
-    "views": 319,
+    "views": 321,
     "likes": 25,
     "caption": "he tried everything 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7718216595734007053"
@@ -718,7 +718,7 @@
    {
     "id": "7720350097581624589",
     "ts": 1797534094,
-    "views": 4142,
+    "views": 4147,
     "likes": 71,
     "caption": "it even did the BACKFLIP 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7720350097581624589"
@@ -756,7 +756,7 @@
     "url": "https://www.tiktok.com/@streamfarmhq/video/7721092244547112206"
    }
   ],
-  "checked_utc": "2026-12-21T11:35:35+00:00"
+  "checked_utc": "2026-12-21T18:02:02+00:00"
  },
  "youtube": {
   "subscribers": null,
