@@ -1,13 +1,13 @@
 {
- "updated_utc": "2026-12-20T22:37:59+00:00",
+ "updated_utc": "2026-12-21T01:43:11+00:00",
  "errors": [],
  "tiktok": {
   "followers": 6,
   "likes": 986,
   "posts": 93,
-  "views": 28171,
+  "views": 28174,
   "median": 185,
-  "best": 4138,
+  "best": 4139,
   "over_1k": 3,
   "over_10k": 0,
   "videos": [
@@ -70,7 +70,7 @@
    {
     "id": "7710748098905083149",
     "ts": 1795298449,
-    "views": 1413,
+    "views": 1414,
     "likes": 35,
     "caption": "Amapiano to the world 🎶 Speed can't stop singing in GTA 6 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7710748098905083149"
@@ -182,7 +182,7 @@
    {
     "id": "7712248122780454157",
     "ts": 1795647696,
-    "views": 63,
+    "views": 64,
     "likes": 1,
     "caption": "Speed really sent the dirt bike backflip in GTA 6 😭🏍️",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7712248122780454157"
@@ -718,7 +718,7 @@
    {
     "id": "7720350097581624589",
     "ts": 1797534094,
-    "views": 4138,
+    "views": 4139,
     "likes": 71,
     "caption": "it even did the BACKFLIP 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7720350097581624589"
@@ -756,7 +756,7 @@
     "url": "https://www.tiktok.com/@streamfarmhq/video/7721092244547112206"
    }
   ],
-  "checked_utc": "2026-12-20T22:37:59+00:00"
+  "checked_utc": "2026-12-21T01:43:11+00:00"
  },
  "youtube": {
   "subscribers": null,
