@@ -1,13 +1,13 @@
 {
- "updated_utc": "2026-12-22T00:54:04+00:00",
+ "updated_utc": "2026-12-22T07:11:42+00:00",
  "errors": [],
  "tiktok": {
   "followers": 6,
-  "likes": 986,
-  "posts": 94,
-  "views": 28257,
+  "likes": 987,
+  "posts": 95,
+  "views": 28422,
   "median": 184,
-  "best": 4148,
+  "best": 4149,
   "over_1k": 3,
   "over_10k": 0,
   "videos": [
@@ -46,7 +46,7 @@
    {
     "id": "7710430840076979470",
     "ts": 1795224587,
-    "views": 353,
+    "views": 354,
     "likes": 6,
     "caption": "\"There's no way I die like this\" 😭🚁 Speed vs the GTA 6 police helicop...",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7710430840076979470"
@@ -686,7 +686,7 @@
    {
     "id": "7719237030273682701",
     "ts": 1797274956,
-    "views": 855,
+    "views": 856,
     "likes": 75,
     "caption": "get up son 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7719237030273682701"
@@ -718,7 +718,7 @@
    {
     "id": "7720350097581624589",
     "ts": 1797534094,
-    "views": 4148,
+    "views": 4149,
     "likes": 71,
     "caption": "it even did the BACKFLIP 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7720350097581624589"
@@ -734,7 +734,7 @@
    {
     "id": "7720721099864034573",
     "ts": 1797620492,
-    "views": 101,
+    "views": 102,
     "likes": 1,
     "caption": "the stairs were right there 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7720721099864034573"
@@ -762,9 +762,17 @@
     "likes": 0,
     "caption": "real human stuff 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7721834789132586254"
+   },
+   {
+    "id": "7721958691162934542",
+    "ts": 1797908619,
+    "views": 161,
+    "likes": 1,
+    "caption": "arrested for stealing egg tarts 😭",
+    "url": "https://www.tiktok.com/@streamfarmhq/video/7721958691162934542"
    }
   ],
-  "checked_utc": "2026-12-22T00:54:04+00:00"
+  "checked_utc": "2026-12-22T07:11:42+00:00"
  },
  "youtube": {
   "subscribers": null,
