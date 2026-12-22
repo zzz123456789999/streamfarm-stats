@@ -1,12 +1,12 @@
 {
- "updated_utc": "2026-12-22T15:10:24+00:00",
+ "updated_utc": "2026-12-22T19:01:33+00:00",
  "errors": [],
  "tiktok": {
   "followers": 6,
-  "likes": 989,
+  "likes": 991,
   "posts": 97,
-  "views": 28617,
-  "median": 183,
+  "views": 28667,
+  "median": 184,
   "best": 4149,
   "over_1k": 3,
   "over_10k": 0,
@@ -582,7 +582,7 @@
    {
     "id": "7717381599557455134",
     "ts": 1796842935,
-    "views": 265,
+    "views": 266,
     "likes": 7,
     "caption": "he's 18 trust 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7717381599557455134"
@@ -766,7 +766,7 @@
    {
     "id": "7721958691162934542",
     "ts": 1797908619,
-    "views": 171,
+    "views": 186,
     "likes": 1,
     "caption": "arrested for stealing egg tarts 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7721958691162934542"
@@ -774,7 +774,7 @@
    {
     "id": "7722097250565999886",
     "ts": 1797940949,
-    "views": 83,
+    "views": 85,
     "likes": 1,
     "caption": "they had to bring out a stretcher 😭 Follow @ufbots on Instagram",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7722097250565999886"
@@ -782,13 +782,13 @@
    {
     "id": "7722104554229222670",
     "ts": 1797942644,
-    "views": 99,
-    "likes": 1,
+    "views": 131,
+    "likes": 3,
     "caption": "bro forgot how to stand 😭 Follow @ufbots on Instagram",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7722104554229222670"
    }
   ],
-  "checked_utc": "2026-12-22T15:10:24+00:00"
+  "checked_utc": "2026-12-22T19:01:33+00:00"
  },
  "youtube": {
   "subscribers": null,
@@ -1098,14 +1098,14 @@
  },
  "instagram": {
   "followers": 0,
-  "posts": 82,
-  "views": 0,
+  "posts": 86,
+  "views": 110,
   "median": 0,
-  "best": 0,
+  "best": 110,
   "over_1k": 0,
   "over_10k": 0,
   "window": "latest 12 reels",
-  "checked_utc": "2026-12-21T11:05:36+00:00"
+  "checked_utc": "2026-12-22T18:57:46+00:00"
  },
  "money": {
   "approved_usd": 0,
