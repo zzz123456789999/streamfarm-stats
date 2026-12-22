@@ -1,12 +1,12 @@
 {
- "updated_utc": "2026-12-22T07:11:42+00:00",
+ "updated_utc": "2026-12-22T15:10:24+00:00",
  "errors": [],
  "tiktok": {
   "followers": 6,
-  "likes": 987,
-  "posts": 95,
-  "views": 28422,
-  "median": 184,
+  "likes": 989,
+  "posts": 97,
+  "views": 28617,
+  "median": 183,
   "best": 4149,
   "over_1k": 3,
   "over_10k": 0,
@@ -70,7 +70,7 @@
    {
     "id": "7710748098905083149",
     "ts": 1795298449,
-    "views": 1423,
+    "views": 1424,
     "likes": 35,
     "caption": "Amapiano to the world 🎶 Speed can't stop singing in GTA 6 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7710748098905083149"
@@ -630,7 +630,7 @@
    {
     "id": "7718247310097960206",
     "ts": 1797044510,
-    "views": 305,
+    "views": 306,
     "likes": 24,
     "caption": "fake speed got exposed 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7718247310097960206"
@@ -734,7 +734,7 @@
    {
     "id": "7720721099864034573",
     "ts": 1797620492,
-    "views": 102,
+    "views": 103,
     "likes": 1,
     "caption": "the stairs were right there 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7720721099864034573"
@@ -766,13 +766,29 @@
    {
     "id": "7721958691162934542",
     "ts": 1797908619,
-    "views": 161,
+    "views": 171,
     "likes": 1,
     "caption": "arrested for stealing egg tarts 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7721958691162934542"
+   },
+   {
+    "id": "7722097250565999886",
+    "ts": 1797940949,
+    "views": 83,
+    "likes": 1,
+    "caption": "they had to bring out a stretcher 😭 Follow @ufbots on Instagram",
+    "url": "https://www.tiktok.com/@streamfarmhq/video/7722097250565999886"
+   },
+   {
+    "id": "7722104554229222670",
+    "ts": 1797942644,
+    "views": 99,
+    "likes": 1,
+    "caption": "bro forgot how to stand 😭 Follow @ufbots on Instagram",
+    "url": "https://www.tiktok.com/@streamfarmhq/video/7722104554229222670"
    }
   ],
-  "checked_utc": "2026-12-22T07:11:42+00:00"
+  "checked_utc": "2026-12-22T15:10:24+00:00"
  },
  "youtube": {
   "subscribers": null,
