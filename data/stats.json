@@ -1,11 +1,11 @@
 {
- "updated_utc": "2026-12-23T20:20:13+00:00",
+ "updated_utc": "2026-12-23T20:45:20+00:00",
  "errors": [],
  "tiktok": {
   "followers": 6,
   "likes": 997,
   "posts": 99,
-  "views": 28929,
+  "views": 28930,
   "median": 183,
   "best": 4150,
   "over_1k": 3,
@@ -798,13 +798,13 @@
    {
     "id": "7722576836173106445",
     "ts": 1798052556,
-    "views": 35,
+    "views": 36,
     "likes": 0,
     "caption": "y'all massive bro 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7722576836173106445"
    }
   ],
-  "checked_utc": "2026-12-23T20:20:13+00:00"
+  "checked_utc": "2026-12-23T20:45:20+00:00"
  },
  "youtube": {
   "subscribers": null,
@@ -1114,14 +1114,14 @@
  },
  "instagram": {
   "followers": 0,
-  "posts": 86,
-  "views": 110,
+  "posts": 88,
+  "views": 146,
   "median": 0,
   "best": 110,
   "over_1k": 0,
   "over_10k": 0,
   "window": "latest 12 reels",
-  "checked_utc": "2026-12-22T19:05:15+00:00"
+  "checked_utc": "2026-12-23T20:43:38+00:00"
  },
  "money": {
   "approved_usd": 0,
