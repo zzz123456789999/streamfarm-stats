@@ -1,11 +1,11 @@
 {
- "updated_utc": "2026-12-24T00:35:04+00:00",
+ "updated_utc": "2026-12-24T05:14:10+00:00",
  "errors": [],
  "tiktok": {
   "followers": 6,
   "likes": 998,
-  "posts": 99,
-  "views": 28940,
+  "posts": 100,
+  "views": 28974,
   "median": 183,
   "best": 4150,
   "over_1k": 3,
@@ -190,7 +190,7 @@
    {
     "id": "7712271052142873869",
     "ts": 1795653049,
-    "views": 20,
+    "views": 21,
     "likes": 0,
     "caption": "\"FREE THE BEAR\" 😭🐻 Speed broke a bear out of a truck in GTA 6",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7712271052142873869"
@@ -430,7 +430,7 @@
    {
     "id": "7715216724404096270",
     "ts": 1796338878,
-    "views": 393,
+    "views": 394,
     "likes": 29,
     "caption": "he really kept this secret for years",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7715216724404096270"
@@ -622,7 +622,7 @@
    {
     "id": "7718216595734007053",
     "ts": 1797037351,
-    "views": 322,
+    "views": 323,
     "likes": 25,
     "caption": "he tried everything 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7718216595734007053"
@@ -702,7 +702,7 @@
    {
     "id": "7719979193127193870",
     "ts": 1797447755,
-    "views": 3059,
+    "views": 3060,
     "likes": 53,
     "caption": "somebody turn it OFF 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7719979193127193870"
@@ -798,13 +798,21 @@
    {
     "id": "7722576836173106445",
     "ts": 1798052556,
-    "views": 42,
+    "views": 43,
     "likes": 0,
     "caption": "y'all massive bro 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7722576836173106445"
+   },
+   {
+    "id": "7722699983333379341",
+    "ts": 1798081217,
+    "views": 29,
+    "likes": 0,
+    "caption": "this bike weird as hell bro 😭",
+    "url": "https://www.tiktok.com/@streamfarmhq/video/7722699983333379341"
    }
   ],
-  "checked_utc": "2026-12-24T00:35:04+00:00"
+  "checked_utc": "2026-12-24T05:14:10+00:00"
  },
  "youtube": {
   "subscribers": null,
@@ -1114,14 +1122,14 @@
  },
  "instagram": {
   "followers": 0,
-  "posts": 88,
+  "posts": 89,
   "views": 146,
   "median": 0,
   "best": 110,
   "over_1k": 0,
   "over_10k": 0,
   "window": "latest 12 reels",
-  "checked_utc": "2026-12-23T20:43:38+00:00"
+  "checked_utc": "2026-12-24T05:13:48+00:00"
  },
  "money": {
   "approved_usd": 0,
