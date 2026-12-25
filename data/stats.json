@@ -1,11 +1,11 @@
 {
- "updated_utc": "2026-12-25T17:37:03+00:00",
+ "updated_utc": "2026-12-25T19:09:38+00:00",
  "errors": [],
  "tiktok": {
   "followers": 6,
   "likes": 1025,
-  "posts": 102,
-  "views": 29412,
+  "posts": 103,
+  "views": 29434,
   "median": 183,
   "best": 4153,
   "over_1k": 3,
@@ -70,7 +70,7 @@
    {
     "id": "7710748098905083149",
     "ts": 1795298449,
-    "views": 1445,
+    "views": 1446,
     "likes": 36,
     "caption": "Amapiano to the world 🎶 Speed can't stop singing in GTA 6 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7710748098905083149"
@@ -430,7 +430,7 @@
    {
     "id": "7715216724404096270",
     "ts": 1796338878,
-    "views": 395,
+    "views": 396,
     "likes": 29,
     "caption": "he really kept this secret for years",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7715216724404096270"
@@ -826,9 +826,17 @@
     "likes": 1,
     "caption": "what is this water even for 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7723071231724948750"
+   },
+   {
+    "id": "7723318813722283277",
+    "ts": 1798225310,
+    "views": 20,
+    "likes": 0,
+    "caption": "why is it smoking 😭",
+    "url": "https://www.tiktok.com/@streamfarmhq/video/7723318813722283277"
    }
   ],
-  "checked_utc": "2026-12-25T17:37:03+00:00"
+  "checked_utc": "2026-12-25T19:09:38+00:00"
  },
  "youtube": {
   "subscribers": null,
@@ -1138,14 +1146,14 @@
  },
  "instagram": {
   "followers": 0,
-  "posts": 91,
+  "posts": 92,
   "views": 146,
   "median": 0,
   "best": 110,
   "over_1k": 0,
   "over_10k": 0,
   "window": "latest 12 reels",
-  "checked_utc": "2026-12-25T17:36:41+00:00"
+  "checked_utc": "2026-12-25T19:09:09+00:00"
  },
  "money": {
   "approved_usd": 0,
