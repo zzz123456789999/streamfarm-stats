@@ -1,11 +1,11 @@
 {
- "updated_utc": "2026-12-24T20:23:31+00:00",
+ "updated_utc": "2026-12-25T00:28:09+00:00",
  "errors": [],
  "tiktok": {
   "followers": 6,
-  "likes": 1009,
+  "likes": 1024,
   "posts": 101,
-  "views": 29156,
+  "views": 29294,
   "median": 183,
   "best": 4152,
   "over_1k": 3,
@@ -622,7 +622,7 @@
    {
     "id": "7718216595734007053",
     "ts": 1797037351,
-    "views": 323,
+    "views": 326,
     "likes": 25,
     "caption": "he tried everything 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7718216595734007053"
@@ -814,13 +814,13 @@
    {
     "id": "7722947741764177165",
     "ts": 1798138899,
-    "views": 166,
-    "likes": 11,
+    "views": 301,
+    "likes": 26,
     "caption": "getting mogged by kids is crazy 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7722947741764177165"
    }
   ],
-  "checked_utc": "2026-12-24T20:23:31+00:00"
+  "checked_utc": "2026-12-25T00:28:09+00:00"
  },
  "youtube": {
   "subscribers": null,
