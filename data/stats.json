@@ -1,11 +1,11 @@
 {
- "updated_utc": "2026-12-25T06:44:16+00:00",
+ "updated_utc": "2026-12-25T10:31:09+00:00",
  "errors": [],
  "tiktok": {
   "followers": 6,
   "likes": 1025,
   "posts": 102,
-  "views": 29396,
+  "views": 29402,
   "median": 183,
   "best": 4152,
   "over_1k": 3,
@@ -70,7 +70,7 @@
    {
     "id": "7710748098905083149",
     "ts": 1795298449,
-    "views": 1443,
+    "views": 1444,
     "likes": 36,
     "caption": "Amapiano to the world 🎶 Speed can't stop singing in GTA 6 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7710748098905083149"
@@ -734,7 +734,7 @@
    {
     "id": "7720721099864034573",
     "ts": 1797620492,
-    "views": 107,
+    "views": 108,
     "likes": 1,
     "caption": "the stairs were right there 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7720721099864034573"
@@ -758,7 +758,7 @@
    {
     "id": "7721834789132586254",
     "ts": 1797879770,
-    "views": 57,
+    "views": 58,
     "likes": 0,
     "caption": "real human stuff 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7721834789132586254"
@@ -814,7 +814,7 @@
    {
     "id": "7722947741764177165",
     "ts": 1798138899,
-    "views": 309,
+    "views": 311,
     "likes": 26,
     "caption": "getting mogged by kids is crazy 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7722947741764177165"
@@ -822,13 +822,13 @@
    {
     "id": "7723071231724948750",
     "ts": 1798167658,
-    "views": 85,
+    "views": 86,
     "likes": 1,
     "caption": "what is this water even for 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7723071231724948750"
    }
   ],
-  "checked_utc": "2026-12-25T06:44:16+00:00"
+  "checked_utc": "2026-12-25T10:31:09+00:00"
  },
  "youtube": {
   "subscribers": null,
@@ -1138,14 +1138,14 @@
  },
  "instagram": {
   "followers": 0,
-  "posts": 89,
+  "posts": 91,
   "views": 146,
   "median": 0,
   "best": 110,
   "over_1k": 0,
   "over_10k": 0,
   "window": "latest 12 reels",
-  "checked_utc": "2026-12-24T05:13:48+00:00"
+  "checked_utc": "2026-12-25T10:30:51+00:00"
  },
  "money": {
   "approved_usd": 0,
