@@ -1,11 +1,11 @@
 {
- "updated_utc": "2026-12-26T10:44:33+00:00",
+ "updated_utc": "2026-12-26T11:13:14+00:00",
  "errors": [],
  "tiktok": {
   "followers": 6,
-  "likes": 1055,
-  "posts": 105,
-  "views": 29962,
+  "likes": 1059,
+  "posts": 106,
+  "views": 30051,
   "median": 183,
   "best": 4153,
   "over_1k": 3,
@@ -318,7 +318,7 @@
    {
     "id": "7714134527433510158",
     "ts": 1796086912,
-    "views": 162,
+    "views": 163,
     "likes": 3,
     "caption": "why are the cops everywhere in gta 6 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7714134527433510158"
@@ -838,7 +838,7 @@
    {
     "id": "7723442284322229518",
     "ts": 1798254054,
-    "views": 241,
+    "views": 242,
     "likes": 18,
     "caption": "speed riding a horse in japan 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7723442284322229518"
@@ -846,13 +846,21 @@
    {
     "id": "7723551569983114510",
     "ts": 1798279564,
-    "views": 137,
-    "likes": 5,
+    "views": 201,
+    "likes": 9,
     "caption": "we just lost to 100 kids 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7723551569983114510"
+   },
+   {
+    "id": "7723566961728228622",
+    "ts": 1798283148,
+    "views": 23,
+    "likes": 0,
+    "caption": "bro learned this 3 minutes ago 😭",
+    "url": "https://www.tiktok.com/@streamfarmhq/video/7723566961728228622"
    }
   ],
-  "checked_utc": "2026-12-26T10:44:33+00:00"
+  "checked_utc": "2026-12-26T11:13:14+00:00"
  },
  "youtube": {
   "subscribers": null,
@@ -1162,14 +1170,14 @@
  },
  "instagram": {
   "followers": 0,
-  "posts": 93,
+  "posts": 95,
   "views": 146,
   "median": 0,
   "best": 110,
   "over_1k": 0,
   "over_10k": 0,
   "window": "latest 12 reels",
-  "checked_utc": "2026-12-26T08:52:28+00:00"
+  "checked_utc": "2026-12-26T11:12:52+00:00"
  },
  "money": {
   "approved_usd": 0,
