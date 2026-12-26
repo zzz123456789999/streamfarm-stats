@@ -1,12 +1,12 @@
 {
- "updated_utc": "2026-12-25T23:43:44+00:00",
+ "updated_utc": "2026-12-26T03:52:18+00:00",
  "errors": [],
  "tiktok": {
   "followers": 6,
-  "likes": 1031,
-  "posts": 103,
-  "views": 29564,
-  "median": 183,
+  "likes": 1034,
+  "posts": 104,
+  "views": 29654,
+  "median": 181,
   "best": 4153,
   "over_1k": 3,
   "over_10k": 0,
@@ -382,7 +382,7 @@
    {
     "id": "7714814686994173197",
     "ts": 1796245288,
-    "views": 194,
+    "views": 195,
     "likes": 9,
     "caption": "we don't talk about 2011",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7714814686994173197"
@@ -694,7 +694,7 @@
    {
     "id": "7719360283369688333",
     "ts": 1797303636,
-    "views": 184,
+    "views": 185,
     "likes": 8,
     "caption": "this robot has no respect 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7719360283369688333"
@@ -750,7 +750,7 @@
    {
     "id": "7721092244547112206",
     "ts": 1797706888,
-    "views": 59,
+    "views": 60,
     "likes": 1,
     "caption": "am i about to die?? 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7721092244547112206"
@@ -830,13 +830,21 @@
    {
     "id": "7723318813722283277",
     "ts": 1798225310,
-    "views": 149,
-    "likes": 6,
+    "views": 151,
+    "likes": 7,
     "caption": "why is it smoking 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7723318813722283277"
+   },
+   {
+    "id": "7723442284322229518",
+    "ts": 1798254054,
+    "views": 85,
+    "likes": 2,
+    "caption": "speed riding a horse in japan 😭",
+    "url": "https://www.tiktok.com/@streamfarmhq/video/7723442284322229518"
    }
   ],
-  "checked_utc": "2026-12-25T23:43:44+00:00"
+  "checked_utc": "2026-12-26T03:52:18+00:00"
  },
  "youtube": {
   "subscribers": null,
