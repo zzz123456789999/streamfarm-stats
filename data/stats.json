@@ -1,11 +1,11 @@
 {
- "updated_utc": "2026-12-26T16:43:27+00:00",
+ "updated_utc": "2026-12-26T20:34:40+00:00",
  "errors": [],
  "tiktok": {
   "followers": 6,
   "likes": 1066,
   "posts": 106,
-  "views": 30375,
+  "views": 30406,
   "median": 184,
   "best": 4153,
   "over_1k": 3,
@@ -70,7 +70,7 @@
    {
     "id": "7710748098905083149",
     "ts": 1795298449,
-    "views": 1447,
+    "views": 1448,
     "likes": 36,
     "caption": "Amapiano to the world 🎶 Speed can't stop singing in GTA 6 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7710748098905083149"
@@ -814,7 +814,7 @@
    {
     "id": "7722947741764177165",
     "ts": 1798138899,
-    "views": 328,
+    "views": 331,
     "likes": 26,
     "caption": "getting mogged by kids is crazy 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7722947741764177165"
@@ -838,7 +838,7 @@
    {
     "id": "7723442284322229518",
     "ts": 1798254054,
-    "views": 243,
+    "views": 247,
     "likes": 18,
     "caption": "speed riding a horse in japan 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7723442284322229518"
@@ -846,7 +846,7 @@
    {
     "id": "7723551569983114510",
     "ts": 1798279564,
-    "views": 261,
+    "views": 264,
     "likes": 11,
     "caption": "we just lost to 100 kids 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7723551569983114510"
@@ -854,13 +854,13 @@
    {
     "id": "7723566961728228622",
     "ts": 1798283148,
-    "views": 275,
+    "views": 295,
     "likes": 5,
     "caption": "bro learned this 3 minutes ago 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7723566961728228622"
    }
   ],
-  "checked_utc": "2026-12-26T16:43:27+00:00"
+  "checked_utc": "2026-12-26T20:34:40+00:00"
  },
  "youtube": {
   "subscribers": null,
