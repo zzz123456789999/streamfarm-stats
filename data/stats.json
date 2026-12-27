@@ -1,12 +1,12 @@
 {
- "updated_utc": "2026-12-27T00:15:14+00:00",
+ "updated_utc": "2026-12-27T06:12:03+00:00",
  "errors": [],
  "tiktok": {
   "followers": 6,
-  "likes": 1067,
+  "likes": 1068,
   "posts": 106,
-  "views": 29837,
-  "median": 183,
+  "views": 30448,
+  "median": 184,
   "best": 4153,
   "over_1k": 3,
   "over_10k": 0,
@@ -318,7 +318,7 @@
    {
     "id": "7714134527433510158",
     "ts": 1796086912,
-    "views": 163,
+    "views": 164,
     "likes": 3,
     "caption": "why are the cops everywhere in gta 6 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7714134527433510158"
@@ -758,7 +758,7 @@
    {
     "id": "7721834789132586254",
     "ts": 1797879770,
-    "views": 0,
+    "views": 58,
     "likes": 0,
     "caption": "real human stuff 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7721834789132586254"
@@ -766,8 +766,8 @@
    {
     "id": "7721958691162934542",
     "ts": 1797908619,
-    "views": 0,
-    "likes": 0,
+    "views": 235,
+    "likes": 3,
     "caption": "arrested for stealing egg tarts 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7721958691162934542"
    },
@@ -798,7 +798,7 @@
    {
     "id": "7722576836173106445",
     "ts": 1798052556,
-    "views": 0,
+    "views": 47,
     "likes": 0,
     "caption": "y'all massive bro 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7722576836173106445"
@@ -814,7 +814,7 @@
    {
     "id": "7722947741764177165",
     "ts": 1798138899,
-    "views": 336,
+    "views": 338,
     "likes": 26,
     "caption": "getting mogged by kids is crazy 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7722947741764177165"
@@ -822,31 +822,31 @@
    {
     "id": "7723071231724948750",
     "ts": 1798167658,
-    "views": 0,
-    "likes": 0,
+    "views": 89,
+    "likes": 1,
     "caption": "what is this water even for 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7723071231724948750"
    },
    {
     "id": "7723318813722283277",
     "ts": 1798225310,
-    "views": 0,
-    "likes": 0,
+    "views": 159,
+    "likes": 7,
     "caption": "why is it smoking 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7723318813722283277"
    },
    {
     "id": "7723442284322229518",
     "ts": 1798254054,
-    "views": 249,
-    "likes": 19,
+    "views": 267,
+    "likes": 20,
     "caption": "speed riding a horse in japan 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7723442284322229518"
    },
    {
     "id": "7723551569983114510",
     "ts": 1798279564,
-    "views": 266,
+    "views": 268,
     "likes": 11,
     "caption": "we just lost to 100 kids 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7723551569983114510"
@@ -860,7 +860,7 @@
     "url": "https://www.tiktok.com/@streamfarmhq/video/7723566961728228622"
    }
   ],
-  "checked_utc": "2026-12-27T00:15:14+00:00"
+  "checked_utc": "2026-12-27T06:12:03+00:00"
  },
  "youtube": {
   "subscribers": null,
