@@ -1,12 +1,12 @@
 {
- "updated_utc": "2026-12-29T11:51:34+00:00",
+ "updated_utc": "2026-12-29T19:25:07+00:00",
  "errors": [],
  "tiktok": {
   "followers": 5,
-  "likes": 1086,
-  "posts": 108,
-  "views": 30917,
-  "median": 184,
+  "likes": 1091,
+  "posts": 109,
+  "views": 31020,
+  "median": 183,
   "best": 4157,
   "over_1k": 3,
   "over_10k": 0,
@@ -70,7 +70,7 @@
    {
     "id": "7710748098905083149",
     "ts": 1795298449,
-    "views": 1459,
+    "views": 1460,
     "likes": 36,
     "caption": "Amapiano to the world 🎶 Speed can't stop singing in GTA 6 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7710748098905083149"
@@ -134,7 +134,7 @@
    {
     "id": "7711876987228441870",
     "ts": 1795561295,
-    "views": 503,
+    "views": 506,
     "likes": 7,
     "caption": "Wait… why is the Red Hulk in GTA 6?? 😭 Speed's reaction",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7711876987228441870"
@@ -590,7 +590,7 @@
    {
     "id": "7717412419059993870",
     "ts": 1796850105,
-    "views": 117,
+    "views": 118,
     "likes": 2,
     "caption": "unc never misses 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7717412419059993870"
@@ -622,7 +622,7 @@
    {
     "id": "7718216595734007053",
     "ts": 1797037351,
-    "views": 326,
+    "views": 327,
     "likes": 25,
     "caption": "he tried everything 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7718216595734007053"
@@ -814,7 +814,7 @@
    {
     "id": "7722947741764177165",
     "ts": 1798138899,
-    "views": 397,
+    "views": 406,
     "likes": 29,
     "caption": "getting mogged by kids is crazy 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7722947741764177165"
@@ -870,13 +870,21 @@
    {
     "id": "7724555540528925966",
     "ts": 1798513249,
-    "views": 261,
+    "views": 312,
     "likes": 10,
     "caption": "he really said any new challengers 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7724555540528925966"
+   },
+   {
+    "id": "7724803409362128142",
+    "ts": 1798570960,
+    "views": 37,
+    "likes": 5,
+    "caption": "speed really did a backflip on top of merdeka 118 in malaysia 😭",
+    "url": "https://www.tiktok.com/@streamfarmhq/video/7724803409362128142"
    }
   ],
-  "checked_utc": "2026-12-29T11:51:34+00:00"
+  "checked_utc": "2026-12-29T19:25:07+00:00"
  },
  "youtube": {
   "subscribers": null,
