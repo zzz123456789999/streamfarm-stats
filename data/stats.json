@@ -1,13 +1,13 @@
 {
- "updated_utc": "2026-12-29T03:49:32+00:00",
+ "updated_utc": "2026-12-29T10:07:52+00:00",
  "errors": [],
  "tiktok": {
   "followers": 5,
-  "likes": 1077,
+  "likes": 1086,
   "posts": 108,
-  "views": 30752,
-  "median": 183,
-  "best": 4156,
+  "views": 30913,
+  "median": 184,
+  "best": 4157,
   "over_1k": 3,
   "over_10k": 0,
   "videos": [
@@ -70,7 +70,7 @@
    {
     "id": "7710748098905083149",
     "ts": 1795298449,
-    "views": 1458,
+    "views": 1459,
     "likes": 36,
     "caption": "Amapiano to the world 🎶 Speed can't stop singing in GTA 6 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7710748098905083149"
@@ -718,7 +718,7 @@
    {
     "id": "7720350097581624589",
     "ts": 1797534094,
-    "views": 4156,
+    "views": 4157,
     "likes": 71,
     "caption": "it even did the BACKFLIP 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7720350097581624589"
@@ -814,7 +814,7 @@
    {
     "id": "7722947741764177165",
     "ts": 1798138899,
-    "views": 381,
+    "views": 395,
     "likes": 29,
     "caption": "getting mogged by kids is crazy 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7722947741764177165"
@@ -870,13 +870,13 @@
    {
     "id": "7724555540528925966",
     "ts": 1798513249,
-    "views": 114,
-    "likes": 1,
+    "views": 259,
+    "likes": 10,
     "caption": "he really said any new challengers 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7724555540528925966"
    }
   ],
-  "checked_utc": "2026-12-29T03:49:32+00:00"
+  "checked_utc": "2026-12-29T10:07:52+00:00"
  },
  "youtube": {
   "subscribers": null,
@@ -1186,14 +1186,14 @@
  },
  "instagram": {
   "followers": 0,
-  "posts": 95,
+  "posts": 97,
   "views": 146,
   "median": 0,
   "best": 110,
   "over_1k": 0,
   "over_10k": 0,
   "window": "latest 12 reels",
-  "checked_utc": "2026-12-26T11:12:52+00:00"
+  "checked_utc": "2026-12-29T10:07:32+00:00"
  },
  "money": {
   "approved_usd": 0,
