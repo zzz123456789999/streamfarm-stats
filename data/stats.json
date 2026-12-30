@@ -1,13 +1,13 @@
 {
- "updated_utc": "2026-12-30T07:29:58+00:00",
+ "updated_utc": "2026-12-30T15:28:18+00:00",
  "errors": [],
  "tiktok": {
   "followers": 5,
-  "likes": 1095,
+  "likes": 1096,
   "posts": 110,
-  "views": 31275,
+  "views": 31681,
   "median": 184,
-  "best": 4157,
+  "best": 4162,
   "over_1k": 3,
   "over_10k": 0,
   "videos": [
@@ -326,7 +326,7 @@
    {
     "id": "7714165269328858398",
     "ts": 1796094071,
-    "views": 263,
+    "views": 264,
     "likes": 12,
     "caption": "bro hasn't slept in 40 hours",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7714165269328858398"
@@ -718,7 +718,7 @@
    {
     "id": "7720350097581624589",
     "ts": 1797534094,
-    "views": 4157,
+    "views": 4162,
     "likes": 71,
     "caption": "it even did the BACKFLIP 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7720350097581624589"
@@ -782,7 +782,7 @@
    {
     "id": "7722104554229222670",
     "ts": 1797942644,
-    "views": 166,
+    "views": 167,
     "likes": 5,
     "caption": "bro forgot how to stand 😭 Follow @ufbots on Instagram",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7722104554229222670"
@@ -814,7 +814,7 @@
    {
     "id": "7722947741764177165",
     "ts": 1798138899,
-    "views": 410,
+    "views": 416,
     "likes": 29,
     "caption": "getting mogged by kids is crazy 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7722947741764177165"
@@ -862,7 +862,7 @@
    {
     "id": "7724432472682827039",
     "ts": 1798484589,
-    "views": 79,
+    "views": 80,
     "likes": 3,
     "caption": "bro took the biggest bite 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7724432472682827039"
@@ -886,13 +886,13 @@
    {
     "id": "7724926698772335885",
     "ts": 1798599662,
-    "views": 194,
-    "likes": 2,
+    "views": 586,
+    "likes": 3,
     "caption": "jamal loves malaysian food a little too much 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7724926698772335885"
    }
   ],
-  "checked_utc": "2026-12-30T07:29:58+00:00"
+  "checked_utc": "2026-12-30T15:28:18+00:00"
  },
  "youtube": {
   "subscribers": null,
