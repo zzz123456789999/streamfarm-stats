@@ -1,12 +1,12 @@
 {
- "updated_utc": "2026-12-30T15:28:18+00:00",
+ "updated_utc": "2026-12-30T21:34:21+00:00",
  "errors": [],
  "tiktok": {
   "followers": 5,
-  "likes": 1096,
-  "posts": 110,
-  "views": 31681,
-  "median": 184,
+  "likes": 1105,
+  "posts": 111,
+  "views": 31872,
+  "median": 183,
   "best": 4162,
   "over_1k": 3,
   "over_10k": 0,
@@ -70,7 +70,7 @@
    {
     "id": "7710748098905083149",
     "ts": 1795298449,
-    "views": 1462,
+    "views": 1463,
     "likes": 36,
     "caption": "Amapiano to the world 🎶 Speed can't stop singing in GTA 6 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7710748098905083149"
@@ -814,7 +814,7 @@
    {
     "id": "7722947741764177165",
     "ts": 1798138899,
-    "views": 416,
+    "views": 417,
     "likes": 29,
     "caption": "getting mogged by kids is crazy 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7722947741764177165"
@@ -878,21 +878,29 @@
    {
     "id": "7724803409362128142",
     "ts": 1798570960,
-    "views": 43,
-    "likes": 5,
+    "views": 66,
+    "likes": 6,
     "caption": "speed really did a backflip on top of merdeka 118 in malaysia 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7724803409362128142"
    },
    {
     "id": "7724926698772335885",
     "ts": 1798599662,
-    "views": 586,
+    "views": 609,
     "likes": 3,
     "caption": "jamal loves malaysian food a little too much 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7724926698772335885"
+   },
+   {
+    "id": "7725174431542299917",
+    "ts": 1798657344,
+    "views": 143,
+    "likes": 8,
+    "caption": "malaysia taught speed the sepak takraw flip kick 😭",
+    "url": "https://www.tiktok.com/@streamfarmhq/video/7725174431542299917"
    }
   ],
-  "checked_utc": "2026-12-30T15:28:18+00:00"
+  "checked_utc": "2026-12-30T21:34:21+00:00"
  },
  "youtube": {
   "subscribers": null,
