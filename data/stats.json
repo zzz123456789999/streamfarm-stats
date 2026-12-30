@@ -1,12 +1,12 @@
 {
- "updated_utc": "2026-12-30T00:53:39+00:00",
+ "updated_utc": "2026-12-30T07:29:58+00:00",
  "errors": [],
  "tiktok": {
   "followers": 5,
-  "likes": 1093,
-  "posts": 109,
-  "views": 31059,
-  "median": 183,
+  "likes": 1095,
+  "posts": 110,
+  "views": 31275,
+  "median": 184,
   "best": 4157,
   "over_1k": 3,
   "over_10k": 0,
@@ -70,7 +70,7 @@
    {
     "id": "7710748098905083149",
     "ts": 1795298449,
-    "views": 1461,
+    "views": 1462,
     "likes": 36,
     "caption": "Amapiano to the world 🎶 Speed can't stop singing in GTA 6 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7710748098905083149"
@@ -430,7 +430,7 @@
    {
     "id": "7715216724404096270",
     "ts": 1796338878,
-    "views": 396,
+    "views": 397,
     "likes": 29,
     "caption": "he really kept this secret for years",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7715216724404096270"
@@ -510,7 +510,7 @@
    {
     "id": "7716268226115570958",
     "ts": 1796583715,
-    "views": 13,
+    "views": 16,
     "likes": 0,
     "caption": "he said that ain't my baby 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7716268226115570958"
@@ -814,7 +814,7 @@
    {
     "id": "7722947741764177165",
     "ts": 1798138899,
-    "views": 407,
+    "views": 410,
     "likes": 29,
     "caption": "getting mogged by kids is crazy 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7722947741764177165"
@@ -830,7 +830,7 @@
    {
     "id": "7723318813722283277",
     "ts": 1798225310,
-    "views": 163,
+    "views": 164,
     "likes": 7,
     "caption": "why is it smoking 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7723318813722283277"
@@ -870,7 +870,7 @@
    {
     "id": "7724555540528925966",
     "ts": 1798513249,
-    "views": 342,
+    "views": 355,
     "likes": 11,
     "caption": "he really said any new challengers 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7724555540528925966"
@@ -882,9 +882,17 @@
     "likes": 5,
     "caption": "speed really did a backflip on top of merdeka 118 in malaysia 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7724803409362128142"
+   },
+   {
+    "id": "7724926698772335885",
+    "ts": 1798599662,
+    "views": 194,
+    "likes": 2,
+    "caption": "jamal loves malaysian food a little too much 😭",
+    "url": "https://www.tiktok.com/@streamfarmhq/video/7724926698772335885"
    }
   ],
-  "checked_utc": "2026-12-30T00:53:39+00:00"
+  "checked_utc": "2026-12-30T07:29:58+00:00"
  },
  "youtube": {
   "subscribers": null,
