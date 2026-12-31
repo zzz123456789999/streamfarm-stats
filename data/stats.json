@@ -1,11 +1,11 @@
 {
- "updated_utc": "2026-12-31T09:40:23+00:00",
+ "updated_utc": "2026-12-31T11:10:31+00:00",
  "errors": [],
  "tiktok": {
   "followers": 5,
   "likes": 1112,
   "posts": 112,
-  "views": 32097,
+  "views": 32109,
   "median": 184,
   "best": 4162,
   "over_1k": 3,
@@ -862,7 +862,7 @@
    {
     "id": "7724432472682827039",
     "ts": 1798484589,
-    "views": 82,
+    "views": 83,
     "likes": 3,
     "caption": "bro took the biggest bite 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7724432472682827039"
@@ -886,7 +886,7 @@
    {
     "id": "7724926698772335885",
     "ts": 1798599662,
-    "views": 652,
+    "views": 654,
     "likes": 4,
     "caption": "jamal loves malaysian food a little too much 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7724926698772335885"
@@ -894,7 +894,7 @@
    {
     "id": "7725174431542299917",
     "ts": 1798657344,
-    "views": 281,
+    "views": 290,
     "likes": 13,
     "caption": "malaysia taught speed the sepak takraw flip kick 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7725174431542299917"
@@ -908,7 +908,7 @@
     "url": "https://www.tiktok.com/@streamfarmhq/video/7725297585920969998"
    }
   ],
-  "checked_utc": "2026-12-31T09:40:23+00:00"
+  "checked_utc": "2026-12-31T11:10:31+00:00"
  },
  "youtube": {
   "subscribers": null,
@@ -1218,14 +1218,14 @@
  },
  "instagram": {
   "followers": 0,
-  "posts": 97,
-  "views": 146,
+  "posts": 101,
+  "views": 0,
   "median": 0,
-  "best": 110,
+  "best": 0,
   "over_1k": 0,
   "over_10k": 0,
   "window": "latest 12 reels",
-  "checked_utc": "2026-12-29T10:07:32+00:00"
+  "checked_utc": "2026-12-31T11:05:19+00:00"
  },
  "money": {
   "approved_usd": 0,
