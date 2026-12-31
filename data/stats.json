@@ -1,12 +1,12 @@
 {
- "updated_utc": "2026-12-31T02:03:12+00:00",
+ "updated_utc": "2026-12-31T09:40:23+00:00",
  "errors": [],
  "tiktok": {
   "followers": 5,
-  "likes": 1106,
-  "posts": 111,
-  "views": 31960,
-  "median": 185,
+  "likes": 1112,
+  "posts": 112,
+  "views": 32097,
+  "median": 184,
   "best": 4162,
   "over_1k": 3,
   "over_10k": 0,
@@ -70,7 +70,7 @@
    {
     "id": "7710748098905083149",
     "ts": 1795298449,
-    "views": 1463,
+    "views": 1464,
     "likes": 36,
     "caption": "Amapiano to the world 🎶 Speed can't stop singing in GTA 6 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7710748098905083149"
@@ -126,7 +126,7 @@
    {
     "id": "7711552211976719630",
     "ts": 1795485675,
-    "views": 545,
+    "views": 546,
     "likes": 16,
     "caption": "Kai Cenat's first failed mission in GTA 6 was a plane landing 😭✈️",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7711552211976719630"
@@ -574,7 +574,7 @@
    {
     "id": "7716762652592180494",
     "ts": 1796698833,
-    "views": 93,
+    "views": 94,
     "likes": 3,
     "caption": "not the squirrel 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7716762652592180494"
@@ -814,7 +814,7 @@
    {
     "id": "7722947741764177165",
     "ts": 1798138899,
-    "views": 417,
+    "views": 418,
     "likes": 29,
     "caption": "getting mogged by kids is crazy 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7722947741764177165"
@@ -886,21 +886,29 @@
    {
     "id": "7724926698772335885",
     "ts": 1798599662,
-    "views": 629,
-    "likes": 3,
+    "views": 652,
+    "likes": 4,
     "caption": "jamal loves malaysian food a little too much 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7724926698772335885"
    },
    {
     "id": "7725174431542299917",
     "ts": 1798657344,
-    "views": 208,
-    "likes": 9,
+    "views": 281,
+    "likes": 13,
     "caption": "malaysia taught speed the sepak takraw flip kick 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7725174431542299917"
+   },
+   {
+    "id": "7725297585920969998",
+    "ts": 1798686020,
+    "views": 37,
+    "likes": 1,
+    "caption": "all of malaysia pulled up for speed 😭",
+    "url": "https://www.tiktok.com/@streamfarmhq/video/7725297585920969998"
    }
   ],
-  "checked_utc": "2026-12-31T02:03:12+00:00"
+  "checked_utc": "2026-12-31T09:40:23+00:00"
  },
  "youtube": {
   "subscribers": null,
