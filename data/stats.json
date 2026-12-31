@@ -905,9 +905,9 @@
  "youtube": {
   "subscribers": null,
   "posts": 42,
-  "views": 5,
+  "views": 7,
   "median": 0,
-  "best": 1,
+  "best": 2,
   "over_1k": 0,
   "over_10k": 0,
   "videos": [
@@ -1138,7 +1138,7 @@
    {
     "id": "-X8zIAbT9E8",
     "ts": 1796252477,
-    "views": 0,
+    "views": 2,
     "caption": "the no dying rule had him sweating",
     "url": "https://www.youtube.com/shorts/-X8zIAbT9E8"
    },
@@ -1206,7 +1206,7 @@
     "url": "https://www.youtube.com/shorts/VFXbn5_USXM"
    }
   ],
-  "checked_utc": "2026-12-30T11:05:00+00:00"
+  "checked_utc": "2026-12-31T08:07:34+00:00"
  },
  "instagram": {
   "followers": 0,
