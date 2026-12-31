@@ -1,12 +1,12 @@
 {
- "updated_utc": "2026-12-30T21:34:21+00:00",
+ "updated_utc": "2026-12-31T02:03:12+00:00",
  "errors": [],
  "tiktok": {
   "followers": 5,
-  "likes": 1105,
+  "likes": 1106,
   "posts": 111,
-  "views": 31872,
-  "median": 183,
+  "views": 31960,
+  "median": 185,
   "best": 4162,
   "over_1k": 3,
   "over_10k": 0,
@@ -766,7 +766,7 @@
    {
     "id": "7721958691162934542",
     "ts": 1797908619,
-    "views": 235,
+    "views": 236,
     "likes": 3,
     "caption": "arrested for stealing egg tarts 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7721958691162934542"
@@ -862,7 +862,7 @@
    {
     "id": "7724432472682827039",
     "ts": 1798484589,
-    "views": 80,
+    "views": 82,
     "likes": 3,
     "caption": "bro took the biggest bite 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7724432472682827039"
@@ -886,7 +886,7 @@
    {
     "id": "7724926698772335885",
     "ts": 1798599662,
-    "views": 609,
+    "views": 629,
     "likes": 3,
     "caption": "jamal loves malaysian food a little too much 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7724926698772335885"
@@ -894,13 +894,13 @@
    {
     "id": "7725174431542299917",
     "ts": 1798657344,
-    "views": 143,
-    "likes": 8,
+    "views": 208,
+    "likes": 9,
     "caption": "malaysia taught speed the sepak takraw flip kick 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7725174431542299917"
    }
   ],
-  "checked_utc": "2026-12-30T21:34:21+00:00"
+  "checked_utc": "2026-12-31T02:03:12+00:00"
  },
  "youtube": {
   "subscribers": null,
