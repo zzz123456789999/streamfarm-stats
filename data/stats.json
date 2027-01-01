@@ -1,11 +1,11 @@
 {
- "updated_utc": "2027-01-01T11:59:08+00:00",
+ "updated_utc": "2027-01-01T16:03:19+00:00",
  "errors": [],
  "tiktok": {
   "followers": 5,
   "likes": 1127,
   "posts": 115,
-  "views": 32554,
+  "views": 32567,
   "median": 183,
   "best": 4163,
   "over_1k": 3,
@@ -70,7 +70,7 @@
    {
     "id": "7710748098905083149",
     "ts": 1795298449,
-    "views": 1471,
+    "views": 1473,
     "likes": 36,
     "caption": "Amapiano to the world 🎶 Speed can't stop singing in GTA 6 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7710748098905083149"
@@ -102,7 +102,7 @@
    {
     "id": "7711165694372515086",
     "ts": 1795395681,
-    "views": 386,
+    "views": 387,
     "likes": 18,
     "caption": "Part 1: Kai Cenat really went Bigfoot hunting in GTA 6 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7711165694372515086"
@@ -902,7 +902,7 @@
    {
     "id": "7725297585920969998",
     "ts": 1798686020,
-    "views": 43,
+    "views": 44,
     "likes": 1,
     "caption": "all of malaysia pulled up for speed 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7725297585920969998"
@@ -918,7 +918,7 @@
    {
     "id": "7725563508540050701",
     "ts": 1798747936,
-    "views": 169,
+    "views": 177,
     "likes": 4,
     "caption": "speed did a backflip right when the burj khalifa fireworks went off i...",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7725563508540050701"
@@ -926,13 +926,13 @@
    {
     "id": "7725700851670453518",
     "ts": 1798779907,
-    "views": 116,
+    "views": 117,
     "likes": 5,
     "caption": "speed was NOT ready to see himself on the burj khalifa in dubai 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7725700851670453518"
    }
   ],
-  "checked_utc": "2027-01-01T11:59:08+00:00"
+  "checked_utc": "2027-01-01T16:03:19+00:00"
  },
  "youtube": {
   "subscribers": null,
@@ -1242,14 +1242,14 @@
  },
  "instagram": {
   "followers": 0,
-  "posts": 101,
-  "views": 0,
+  "posts": 104,
+  "views": 140,
   "median": 0,
-  "best": 0,
+  "best": 140,
   "over_1k": 0,
   "over_10k": 0,
   "window": "latest 12 reels",
-  "checked_utc": "2026-12-31T11:05:19+00:00"
+  "checked_utc": "2027-01-01T16:03:03+00:00"
  },
  "money": {
   "approved_usd": 0,
