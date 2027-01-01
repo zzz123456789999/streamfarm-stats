@@ -1,8 +1,9 @@
 {
  "instagram": {
   "followers": 0,
-  "posts": 104,
+  "posts": 105,
   "reel_views": [
+   0,
    0,
    140,
    0,
@@ -13,10 +14,9 @@
    0,
    0,
    0,
-   0,
    0
   ],
-  "checked_utc": "2027-01-01T16:03:03+00:00"
+  "checked_utc": "2027-01-01T19:53:20+00:00"
  },
  "money": {
   "approved_usd": 0,
