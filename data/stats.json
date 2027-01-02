@@ -1,12 +1,12 @@
 {
- "updated_utc": "2027-01-01T19:53:37+00:00",
+ "updated_utc": "2027-01-02T00:59:46+00:00",
  "errors": [],
  "tiktok": {
   "followers": 5,
-  "likes": 1129,
+  "likes": 1137,
   "posts": 116,
-  "views": 32624,
-  "median": 182,
+  "views": 32776,
+  "median": 183,
   "best": 4163,
   "over_1k": 3,
   "over_10k": 0,
@@ -70,7 +70,7 @@
    {
     "id": "7710748098905083149",
     "ts": 1795298449,
-    "views": 1474,
+    "views": 1477,
     "likes": 36,
     "caption": "Amapiano to the world 🎶 Speed can't stop singing in GTA 6 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7710748098905083149"
@@ -862,7 +862,7 @@
    {
     "id": "7724432472682827039",
     "ts": 1798484589,
-    "views": 83,
+    "views": 84,
     "likes": 3,
     "caption": "bro took the biggest bite 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7724432472682827039"
@@ -886,7 +886,7 @@
    {
     "id": "7724926698772335885",
     "ts": 1798599662,
-    "views": 665,
+    "views": 666,
     "likes": 4,
     "caption": "jamal loves malaysian food a little too much 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7724926698772335885"
@@ -918,7 +918,7 @@
    {
     "id": "7725563508540050701",
     "ts": 1798747936,
-    "views": 179,
+    "views": 181,
     "likes": 4,
     "caption": "speed did a backflip right when the burj khalifa fireworks went off i...",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7725563508540050701"
@@ -926,7 +926,7 @@
    {
     "id": "7725700851670453518",
     "ts": 1798779907,
-    "views": 117,
+    "views": 121,
     "likes": 5,
     "caption": "speed was NOT ready to see himself on the burj khalifa in dubai 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7725700851670453518"
@@ -934,13 +934,13 @@
    {
     "id": "7725916327839419661",
     "ts": 1798830091,
-    "views": 50,
-    "likes": 2,
+    "views": 191,
+    "likes": 10,
     "caption": "bro is speedrunning all his firsts of 2027 in dubai 😭",
     "url": "https://www.tiktok.com/@streamfarmhq/video/7725916327839419661"
    }
   ],
-  "checked_utc": "2027-01-01T19:53:37+00:00"
+  "checked_utc": "2027-01-02T00:59:46+00:00"
  },
  "youtube": {
   "subscribers": null,
